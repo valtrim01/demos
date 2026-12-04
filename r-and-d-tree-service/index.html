@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en-US"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>R&D Tree Service, Hopewell Junction NY</title><meta name="description" content="Demo website for R&D Tree Service, Hopewell Junction NY, made by Valtrim Fetahu."><meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+
+/* DESIGN: Hudson Valley arborist. Deep hemlock green + cream paper, one warm sawdust accent for actions.
+   TYPE Fraunces (soft serif) headings, Inter body. Radius 14px, no shadows, rings motif.
+   IDEA the review line: "You would never know there was a tree there." */
+:root{color-scheme:light;--bg:#f6f2e8;--ink:#1d2a22;--mut:#57625a;--line:#ddd6c4;--card:#fffdf7;--soft:#f3ead3;--acc:#c9822b;--onacc:#1d2a22;--green:#1f3a2c;--fr:16px}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.6 Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.05;margin:0;letter-spacing:-.015em;text-wrap:balance}
+a{color:inherit}.w{max-width:1160px;margin:0 auto;padding:0 max(5vw,16px)}
+a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.hd{background:var(--green);color:#f6f2e8}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:70px}
+.lg{display:flex;align-items:center;gap:10px;font:600 21px Fraunces,serif;text-decoration:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border-radius:999px;background:var(--acc);color:var(--onacc);font-weight:600;text-decoration:none;white-space:nowrap}
+.btn:hover{filter:brightness(1.08)}.btn.g{background:transparent;color:#f6f2e8;border:1.5px solid #6f8a77}.btn.g:hover{border-color:#f6f2e8}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,64px);align-items:center;padding:clamp(36px,6vw,84px) 0 clamp(56px,8vw,110px)}
+.hero h1{font-size:clamp(40px,6.2vw,80px)}.hero h1 i{color:#e3b06b}
+.hero p{color:#cfd8cf;font-size:clamp(17px,1.6vw,20px);max-width:32em;margin:20px 0 28px}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.rings{width:100%;max-width:420px;justify-self:center;aspect-ratio:1}
+.rings circle{fill:none;stroke:#e3b06b}
+.meta{display:flex;flex-wrap:wrap;gap:18px;margin-top:30px;font-size:15px;color:#b9c6bc}
+.meta b{color:#fff}
+@media(max-width:820px){.hero{grid-template-columns:1fr}.rings{max-width:240px;order:-1;justify-self:start}}
+.sec{padding:clamp(56px,8vw,104px) 0}.sec h2{font-size:clamp(32px,4.2vw,52px)}
+.lead{color:var(--mut);max-width:36em;margin:14px 0 0}
+.list{margin-top:34px;border-top:1px solid var(--ink)}
+.row{display:grid;grid-template-columns:70px minmax(0,1fr) minmax(0,1.3fr);gap:16px;padding:22px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.row span{font:500 15px Fraunces,serif;color:var(--acc)}.row h3{font-size:24px}.row p{margin:0;color:var(--mut)}
+@media(max-width:700px){.row{grid-template-columns:44px minmax(0,1fr)}.row p{grid-column:2}}
+.rev{background:var(--soft)}
+.revs{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,5vw,60px);margin-top:30px;align-items:start}
+.rev blockquote{margin:0}.rev .main p{font:500 clamp(26px,3.2vw,38px)/1.2 Fraunces,serif;margin:0}
+.rev .side{display:grid;gap:18px}.rev .side p{margin:0;font-size:17px}
+.rev small{display:block;margin-top:10px;color:var(--mut);font-size:14px}
+.rev .side blockquote{background:var(--card);border-radius:16px;padding:20px 22px}
+@media(max-width:820px){.revs{grid-template-columns:1fr}}
+.est{background:var(--green);color:#f6f2e8}.est .lead{color:#cfd8cf}.est .qf{color:var(--ink)}
+.eg{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,60px);align-items:start}
+.eg ol{padding-left:20px;margin:22px 0 0}.eg li{margin-bottom:10px}
+@media(max-width:860px){.eg{grid-template-columns:1fr}}
+.info{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.info>div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.info h3{font-size:21px;margin-bottom:10px}.info p{margin:0;color:var(--mut)}
+@media(max-width:820px){.info{grid-template-columns:1fr}}
+footer{border-top:1px solid var(--line);padding:30px 0 40px;font-size:14px;color:var(--mut)}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+
+
+.qf{background:var(--card);border:1px solid var(--line);border-radius:var(--fr,18px);padding:clamp(18px,3vw,28px)}
+.drop{display:block;border:2px dashed var(--acc);border-radius:14px;padding:24px;text-align:center;cursor:pointer;background:var(--soft)}
+.drop.over{filter:brightness(.96)}
+.drop svg{width:40px;height:40px;stroke:var(--acc);fill:none;stroke-width:1.7}
+.drop b{display:block;margin-top:6px}.drop small{color:var(--mut)}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(70px,1fr));gap:8px;margin-top:10px}
+.thumbs div{position:relative;aspect-ratio:1;border-radius:10px;overflow:hidden;background:#ccc}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.thumbs button{position:absolute;top:4px;right:4px;width:24px;height:24px;border-radius:50%;border:0;background:rgba(0,0,0,.65);color:#fff;cursor:pointer}
+.qf label{display:block;font-size:14px;font-weight:600;margin-top:14px}
+.qf input,.qf select,.qf textarea{width:100%;margin-top:6px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font:16px inherit;font-family:inherit;background:var(--bg);color:var(--ink)}
+.qf textarea{min-height:84px;resize:vertical}
+.qf input:focus,.qf select:focus,.qf textarea:focus{outline:2px solid var(--acc);outline-offset:1px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.two label{margin-top:14px}
+.err{color:#c0262d;font-size:14px;min-height:1.2em;margin-top:10px}
+.send{width:100%;margin-top:14px;min-height:50px;border:0;border-radius:12px;background:var(--acc);color:var(--onacc);font:700 16px inherit;font-family:inherit;cursor:pointer}
+.send{font-size:17px;font-weight:700}.again{font-size:15px;font-weight:600}.send:hover{filter:brightness(1.07)}.send:focus-visible,.again:focus-visible,.drop:focus-within{outline:3px solid var(--ink);outline-offset:2px}
+.done{display:none}
+.phone{margin:16px auto 0;max-width:320px;background:#0b141a;border-radius:22px;padding:14px;color:#e9edef;font-size:14px}
+.phone .top{display:flex;gap:10px;align-items:center;padding-bottom:10px;border-bottom:1px solid #22303a;margin-bottom:12px}
+.phone .av{width:30px;height:30px;border-radius:50%;background:var(--acc);color:var(--onacc);display:grid;place-items:center;font-weight:700}
+.bub{background:#005c4b;border-radius:10px 10px 2px 10px;padding:10px 12px;white-space:pre-wrap;line-height:1.45}
+.bub .pics{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-bottom:8px}
+.bub .pics img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px}
+.again{margin-top:14px;min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 15px inherit;font-family:inherit;cursor:pointer}
+@media(max-width:520px){.two{grid-template-columns:1fr}}
+
+</style></head><body>
+<div style="background:#111;color:#eee;font:13px/1.4 system-ui,sans-serif;text-align:center;padding:8px 16px"><b style="color:#fde68a">Demo</b> made for R&amp;D Tree Service by Valtrim Fetahu, to show what your website could look like. Not your official site.</div>
+<header class="hd"><div class="w">
+ <div class="nav"><a class="lg" href="#top"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#e3b06b" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="3"/></svg>R&amp;D Tree Service</a>
+ <a class="btn" href="tel:+18452278520">(845) 227-8520</a></div>
+ <div class="hero" id="top">
+  <div>
+   <h1>When we're done, <i>you'd never know</i> a tree was there.</h1>
+   <p>Removals, trimming and stump grinding from Hopewell Junction. Ramiro's crew takes the tree down, grinds the stump and cleans up before they leave.</p>
+   <div class="acts"><a class="btn" href="#estimate">Send photos for a free estimate</a><a class="btn g" href="tel:+18452278520">Call Ramiro</a></div>
+   <div class="meta"><span><b>5.0</b> on Angi</span><span>Hopewell Junction, NY</span><span>Registered in Putnam County</span></div>
+  </div>
+  <svg class="rings" viewBox="0 0 200 200" aria-hidden="true"><g stroke-width="1.3"><circle cx="100" cy="100" r="96"/><circle cx="98" cy="101" r="84"/><circle cx="101" cy="99" r="73"/><circle cx="99" cy="102" r="61"/><circle cx="100" cy="100" r="50"/><circle cx="102" cy="99" r="39"/><circle cx="99" cy="101" r="28"/><circle cx="100" cy="100" r="17"/><circle cx="100" cy="100" r="6"/></g></svg>
+ </div>
+</div></header>
+<main>
+<section class="sec"><div class="w">
+ <h2>The whole job, start to stump.</h2>
+ <p class="lead">From the first cut to the cleanup.</p>
+ <div class="list">
+  <div class="row"><span>01</span><h3>Tree removal</h3><p>Including hazardous trees that need to come down carefully.</p></div>
+  <div class="row"><span>02</span><h3>Trimming &amp; crown reduction</h3><p>Thinning and shaping so the tree stays healthy and clear of the house.</p></div>
+  <div class="row"><span>03</span><h3>Stump grinding</h3><p>Ground down so the spot can go back to lawn.</p></div>
+  <div class="row"><span>04</span><h3>Storm cleanup</h3><p>Fallen trees and broken limbs cleared after a storm.</p></div>
+  <div class="row"><span>05</span><h3>Land &amp; brush clearing</h3><p>Overgrown lots and brush cleared out.</p></div>
+ </div>
+</div></section>
+
+<section class="sec rev"><div class="w">
+ <h2>Neighbors who've used them.</h2>
+ <div class="revs">
+  <blockquote class="main"><p>"They grind it down to the stump. You would never know there was a tree there."</p><small>Frank D. · Angi review</small></blockquote>
+  <div class="side">
+   <blockquote><p>"We have been using this company for years and they are EXCELLENT!"</p><small>Allison M. · Angi review</small></blockquote>
+   <blockquote><p>"Cleaned up perfectly. They are very professional and friendly."</p><small>Mario M. · Angi review</small></blockquote>
+  </div>
+ </div>
+</div></section>
+
+<section class="sec est" id="estimate"><div class="w eg">
+ <div>
+  <h2>Price the job from a photo.</h2>
+  <p class="lead">Most tree jobs can be estimated from a couple of pictures, so nobody has to wait for a site visit.</p>
+  <ol><li>Get the whole tree in one shot, top to bottom.</li><li>Add a photo showing what's close by: house, fence, wires.</li><li>Ramiro gets back to you with a price.</li></ol>
+  <p style="margin-top:22px">Rather talk? Call <a href="tel:+18452278520"><b>(845) 227-8520</b></a></p>
+ </div>
+ <div><form class="qf" id="qf" novalidate>
+ <label class="drop" id="drop" for="file" style="margin-top:0">
+  <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h3l2-3h6l2 3h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg>
+  <b>Add photos of the tree</b><small>Tap to take or choose photos, up to 6</small>
+ </label>
+ <input id="file" type="file" accept="image/*" multiple hidden>
+ <div class="thumbs" id="thumbs"></div>
+ <label>What do you need?<select id="job"><option>Tree removal</option><option>Trimming / crown reduction</option><option>Stump grinding</option><option>Storm cleanup</option><option>Land or brush clearing</option><option>Something else</option></select></label>
+ <div class="two">
+  <label>Your name<input id="nm" autocomplete="name" placeholder="e.g. Sarah"></label>
+  <label>Phone<input id="ph" type="tel" autocomplete="tel" placeholder="(845) ..."></label>
+ </div>
+ <label>ZIP code<input id="pc" autocomplete="postal-code" inputmode="numeric" placeholder="e.g. 12533"></label>
+ <label>Anything else? (optional)<textarea id="msg" placeholder="e.g. Dead oak leaning toward the driveway"></textarea></label>
+ <div class="err" id="err" role="alert"></div>
+ <button class="send" type="submit">Send photos for a free estimate</button>
+</form>
+<div class="done qf" id="done">
+ <b style="font-size:20px">Sent. Here's what Ramiro would get:</b>
+ <p style="color:var(--mut);margin:6px 0 0;font-size:14px">This is a demo, so nothing was actually sent. On the live site it arrives on Ramiro's phone right away, photos included.</p>
+ <div class="phone"><div class="top"><div class="av">✓</div><div><b>New estimate request</b><br><small style="color:#8696a0">from your website</small></div></div><div class="bub" id="bub"></div></div>
+ <button class="again" id="again" type="button">Try it again</button>
+</div></div>
+</div></section>
+
+<section class="sec"><div class="w info">
+ <div><h3>Based in</h3><p>122 Van Vlack Road<br>Hopewell Junction, NY 12533</p></div>
+ <div><h3>Call or text</h3><p><a href="tel:+18452278520">(845) 227-8520</a><br>rdtreeservice@aol.com</p></div>
+ <div><h3>Registered</h3><p>On the Putnam County Consumer Affairs registered contractor list.</p></div>
+</div></section>
+</main>
+<footer><div class="w"><span>R&amp;D Tree Service · Hopewell Junction, NY</span><span>Demo website by Valtrim Fetahu</span></div></footer>
+
+<script>
+{
+ const files=[],MAX=6,$=id=>document.getElementById(id);
+ const input=$('file'),thumbs=$('thumbs'),drop=$('drop');
+ const render=()=>{thumbs.innerHTML='';files.forEach((f,i)=>{const d=document.createElement('div'),im=document.createElement('img'),b=document.createElement('button');im.src=f;im.alt='Photo '+(i+1);b.type='button';b.textContent='×';b.setAttribute('aria-label','Remove photo');b.onclick=()=>{URL.revokeObjectURL(f);files.splice(i,1);render()};d.append(im,b);thumbs.append(d)})};
+ const add=l=>{for(const f of l){if(files.length<MAX&&f.type.startsWith('image/'))files.push(URL.createObjectURL(f))}render()};
+ input.onchange=()=>{add(input.files);input.value=''};
+ ['dragenter','dragover'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.add('over')}));
+ ['dragleave','drop'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.remove('over')}));
+ drop.addEventListener('drop',e=>add(e.dataTransfer.files));
+ $('qf').onsubmit=e=>{e.preventDefault();const nm=$('nm').value.trim(),ph=$('ph').value.trim(),pc=$('pc').value.trim();
+  if(!nm||!ph||!pc){$('err').textContent='Please add your name, phone and ZIP code so we can get back to you.';return}
+  $('err').textContent='';const bub=$('bub');bub.innerHTML='';
+  if(files.length){const p=document.createElement('div');p.className='pics';files.slice(0,3).forEach(f=>{const i=document.createElement('img');i.src=f;i.alt='';p.append(i)});bub.append(p)}
+  const note=$('msg').value.trim();
+  bub.append(document.createTextNode('Job: '+$('job').value+'\nName: '+nm+'\nPhone: '+ph+'\nZIP: '+pc+(note?'\nNote: '+note:'')+'\nPhotos: '+(files.length||'none')));
+  $('qf').style.display='none';$('done').style.display='block';$('done').scrollIntoView({behavior:'smooth',block:'center'})};
+ $('again').onclick=()=>{$('done').style.display='none';$('qf').style.display='block'};
+}
+</script>
+</body></html>

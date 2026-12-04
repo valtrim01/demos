@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en-US"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Weldon's Plumbing, Texas City TX</title><meta name="description" content="Demo website for Weldon's Plumbing, Texas City TX, made by Valtrim Fetahu."><meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+
+/* DESIGN: work-order / spec-sheet. Graphite ink on cool white, one copper accent for actions,
+   mono labels like a ticket. TYPE IBM Plex Sans (700 headings) + IBM Plex Mono for labels. Radius 4px, hard 1px rules,
+   no shadows. IDEA property managers call Weldon for emergency repairs and repipes; the owner comes out himself. */
+:root{color-scheme:light;--bg:#f7f8f8;--ink:#1c2226;--mut:#59636a;--line:#d6dbde;--card:#fff;--soft:#fbf1ea;--acc:#b5561f;--onacc:#fff;--gr:#1c2226;--fr:6px}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.6 'IBM Plex Sans',system-ui,sans-serif;color:var(--ink);background:var(--bg);overflow-x:clip}
+h1,h2,h3{font-weight:700;line-height:1.06;margin:0;letter-spacing:-.02em;text-wrap:balance}
+.mono{font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+a{color:inherit}.w{max-width:1160px;margin:0 auto;padding:0 max(5vw,16px)}
+a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:68px;border-bottom:1px solid var(--line)}
+.lg{font-weight:700;font-size:20px;text-decoration:none;display:flex;align-items:center;gap:10px}
+.lg i{width:12px;height:28px;background:var(--acc);border-radius:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border-radius:4px;background:var(--acc);color:#fff;font-weight:600;text-decoration:none;white-space:nowrap}
+.btn:hover{background:#97461a}.btn.o{background:var(--card);color:var(--ink);border:1px solid var(--ink)}.btn.o:hover{background:var(--ink);color:#fff}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,64px);align-items:center;padding-top:clamp(36px,6vw,88px);padding-bottom:clamp(36px,6vw,88px)}
+.hero .mono{color:var(--acc)}
+.hero h1{font-size:clamp(40px,6vw,74px);margin-top:14px}
+.hero p{color:var(--mut);font-size:clamp(17px,1.6vw,20px);max-width:31em;margin:20px 0 28px}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.ticket{background:var(--card);border:1px solid var(--ink);border-radius:6px;overflow:hidden}
+.ticket .th{background:var(--gr);color:#fff;display:flex;justify-content:space-between;gap:10px;padding:12px 18px}
+.ticket dl{margin:0;padding:6px 18px 14px}
+.ticket dl div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px dashed var(--line)}
+.ticket dl div:last-child{border-bottom:0}
+.ticket dt{color:var(--mut)}.ticket dd{margin:0;font-weight:600}
+.stamp{display:inline-block;border:2px solid var(--acc);color:var(--acc);padding:2px 8px;border-radius:3px;transform:rotate(-3deg)}
+@media(max-width:820px){.hero{grid-template-columns:1fr}}
+.sec{padding:clamp(56px,8vw,100px) 0}.sec h2{font-size:clamp(30px,4vw,48px)}
+.lead{color:var(--mut);max-width:36em;margin:14px 0 0}
+.who{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border:1px solid var(--ink);margin-top:32px;background:var(--card)}
+.who>div{padding:28px}.who>div+div{border-left:1px solid var(--ink)}
+.who h3{font-size:24px;margin:10px 0 8px}.who p{margin:0;color:var(--mut)}.who ul{margin:14px 0 0;padding-left:18px;color:var(--ink)}
+@media(max-width:760px){.who{grid-template-columns:1fr}.who>div+div{border-left:0;border-top:1px solid var(--ink)}}
+.rev{background:var(--gr);color:#eef1f2}
+.rev blockquote{margin:24px 0 0;font-size:clamp(24px,3vw,36px);line-height:1.3;font-weight:500;max-width:30em}
+.rev blockquote::before{content:"“";color:#e08a52}
+.rev small{display:block;margin-top:14px;color:#a5afb5;font-size:14px}
+.est{background:var(--soft);border-top:1px solid #efd9c8;border-bottom:1px solid #efd9c8}
+.eg{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,60px);align-items:start}
+.eg ol{padding-left:20px;margin:22px 0 0}.eg li{margin-bottom:10px}
+@media(max-width:860px){.eg{grid-template-columns:1fr}}
+.info{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--ink)}
+.info>div{padding:22px 22px 0 0}.info>div+div{padding-left:22px;border-left:1px solid var(--line)}
+.info p{margin:10px 0 0}
+@media(max-width:820px){.info{grid-template-columns:1fr}.info>div,.info>div+div{padding:20px 0;border-left:0;border-bottom:1px solid var(--line)}}
+footer{border-top:1px solid var(--line);padding:30px 0 40px;font-size:14px;color:var(--mut)}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+
+
+.qf{background:var(--card);border:1px solid var(--line);border-radius:var(--fr,18px);padding:clamp(18px,3vw,28px)}
+.drop{display:block;border:2px dashed var(--acc);border-radius:14px;padding:24px;text-align:center;cursor:pointer;background:var(--soft)}
+.drop.over{filter:brightness(.96)}
+.drop svg{width:40px;height:40px;stroke:var(--acc);fill:none;stroke-width:1.7}
+.drop b{display:block;margin-top:6px}.drop small{color:var(--mut)}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(70px,1fr));gap:8px;margin-top:10px}
+.thumbs div{position:relative;aspect-ratio:1;border-radius:10px;overflow:hidden;background:#ccc}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.thumbs button{position:absolute;top:4px;right:4px;width:24px;height:24px;border-radius:50%;border:0;background:rgba(0,0,0,.65);color:#fff;cursor:pointer}
+.qf label{display:block;font-size:14px;font-weight:600;margin-top:14px}
+.qf input,.qf select,.qf textarea{width:100%;margin-top:6px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font:16px inherit;font-family:inherit;background:var(--bg);color:var(--ink)}
+.qf textarea{min-height:84px;resize:vertical}
+.qf input:focus,.qf select:focus,.qf textarea:focus{outline:2px solid var(--acc);outline-offset:1px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.two label{margin-top:14px}
+.err{color:#c0262d;font-size:14px;min-height:1.2em;margin-top:10px}
+.send{width:100%;margin-top:14px;min-height:50px;border:0;border-radius:12px;background:var(--acc);color:var(--onacc);font:700 16px inherit;font-family:inherit;cursor:pointer}
+.send{font-size:17px;font-weight:700}.again{font-size:15px;font-weight:600}.send:hover{filter:brightness(1.07)}.send:focus-visible,.again:focus-visible,.drop:focus-within{outline:3px solid var(--ink);outline-offset:2px}
+.done{display:none}
+.phone{margin:16px auto 0;max-width:320px;background:#0b141a;border-radius:22px;padding:14px;color:#e9edef;font-size:14px}
+.phone .top{display:flex;gap:10px;align-items:center;padding-bottom:10px;border-bottom:1px solid #22303a;margin-bottom:12px}
+.phone .av{width:30px;height:30px;border-radius:50%;background:var(--acc);color:var(--onacc);display:grid;place-items:center;font-weight:700}
+.bub{background:#005c4b;border-radius:10px 10px 2px 10px;padding:10px 12px;white-space:pre-wrap;line-height:1.45}
+.bub .pics{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-bottom:8px}
+.bub .pics img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px}
+.again{margin-top:14px;min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 15px inherit;font-family:inherit;cursor:pointer}
+@media(max-width:520px){.two{grid-template-columns:1fr}}
+
+</style></head><body>
+<div style="background:#111;color:#eee;font:13px/1.4 system-ui,sans-serif;text-align:center;padding:8px 16px"><b style="color:#fde68a">Demo</b> made for Weldon's Plumbing by Valtrim Fetahu, to show what your website could look like. Not your official site.</div>
+<header class="w"><div class="nav"><a class="lg" href="#top"><i aria-hidden="true"></i>Weldon's Plumbing</a>
+ <a class="btn" href="tel:+14096550487">(409) 655-0487</a></div></header>
+<main id="top">
+<section class="w hero">
+ <div>
+  <span class="mono">Residential &amp; commercial · Texas City, TX</span>
+  <h1>The plumber property managers call when it can't wait.</h1>
+  <p>Emergency repairs, major repipes and everyday plumbing for homes and businesses around Texas City. And when you call, it's often Weldon himself who comes out.</p>
+  <div class="acts"><a class="btn" href="#estimate">Send photos for a free estimate</a><a class="btn o" href="tel:+14096550487">Call Weldon</a></div>
+ </div>
+ <div class="ticket" aria-label="Example work order">
+  <div class="th"><span class="mono">Work order</span><span class="mono">Example</span></div>
+  <dl>
+   <div><dt>Customer</dt><dd>Rental property, Texas City</dd></div>
+   <div><dt>Problem</dt><dd>Water under the kitchen sink</dd></div>
+   <div><dt>Photos</dt><dd>3 sent from phone</dd></div>
+   <div><dt>Tech</dt><dd>Weldon</dd></div>
+   <div><dt>Status</dt><dd><span class="stamp mono">Price sent</span></dd></div>
+  </dl>
+ </div>
+</section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+ <h2>Two kinds of customers. Same plumber.</h2>
+ <div class="who">
+  <div><span class="mono" style="color:var(--acc)">For homeowners</span><h3>Leaks, repairs, repipes</h3><p>Residential plumbing from a local Texas City plumber.</p><ul><li>Leaks and emergency repairs</li><li>Repipes</li><li>Everyday plumbing work</li></ul></div>
+  <div><span class="mono" style="color:var(--acc)">For property managers &amp; businesses</span><h3>One number for every unit</h3><p>Commercial and rental work, including major repipes when a property needs it.</p><ul><li>Emergency repairs</li><li>Major repipes</li><li>Commercial plumbing</li></ul></div>
+ </div>
+</div></section>
+
+<section class="sec rev"><div class="w">
+ <span class="mono" style="color:#e08a52">Yelp review</span>
+ <blockquote>…many times when our property management company has needed an emergency repair or major repipe of one of our homes”<small>Brandy B. · Yelp review</small></blockquote>
+</div></section>
+
+<section class="sec est" id="estimate"><div class="w eg">
+ <div>
+  <h2>Show us the leak. Get a price.</h2>
+  <p class="lead">A few photos usually tell Weldon what he's walking into before he drives over.</p>
+  <ol><li>Photograph the problem area and any water damage.</li><li>Add a wider shot so he can see the room or the yard around it.</li><li>Weldon calls or texts you back.</li></ol>
+  <p style="margin-top:22px">Water on the floor right now? Call <a href="tel:+14096550487"><b>(409) 655-0487</b></a></p>
+ </div>
+ <div><form class="qf" id="qf" novalidate>
+ <label class="drop" id="drop" for="file" style="margin-top:0">
+  <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h3l2-3h6l2 3h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg>
+  <b>Add photos of the problem</b><small>Tap to take or choose photos, up to 6</small>
+ </label>
+ <input id="file" type="file" accept="image/*" multiple hidden>
+ <div class="thumbs" id="thumbs"></div>
+ <label>What do you need?<select id="job"><option>Leak or emergency repair</option><option>Repipe</option><option>Drain or fixture</option><option>Commercial / rental property</option><option>Something else</option></select></label>
+ <div class="two">
+  <label>Your name<input id="nm" autocomplete="name" placeholder="e.g. Sarah"></label>
+  <label>Phone<input id="ph" type="tel" autocomplete="tel" placeholder="(409) ..."></label>
+ </div>
+ <label>ZIP code<input id="pc" autocomplete="postal-code" inputmode="numeric" placeholder="e.g. 77590"></label>
+ <label>Anything else? (optional)<textarea id="msg" placeholder="e.g. Slow leak under the upstairs bathroom"></textarea></label>
+ <div class="err" id="err" role="alert"></div>
+ <button class="send" type="submit">Send photos for a free estimate</button>
+</form>
+<div class="done qf" id="done">
+ <b style="font-size:20px">Sent. Here's what Weldon would get:</b>
+ <p style="color:var(--mut);margin:6px 0 0;font-size:14px">This is a demo, so nothing was actually sent. On the live site it arrives on Weldon's phone right away, photos included.</p>
+ <div class="phone"><div class="top"><div class="av">✓</div><div><b>New estimate request</b><br><small style="color:#8696a0">from your website</small></div></div><div class="bub" id="bub"></div></div>
+ <button class="again" id="again" type="button">Try it again</button>
+</div></div>
+</div></section>
+
+<section class="sec"><div class="w"><div class="info">
+ <div><span class="mono">Office</span><p>919 8th Ave N<br>Texas City, TX 77590</p></div>
+ <div><span class="mono">Call or text</span><p><a href="tel:+14096550487">(409) 655-0487</a><br><span style="color:var(--mut)">weldonsplumbing@gmail.com</span></p></div>
+ <div><span class="mono">Member</span><p>Galveston Regional Chamber of Commerce</p></div>
+</div></div></section>
+</main>
+<footer><div class="w"><span>Weldon's Plumbing · Texas City, TX</span><span>Demo website by Valtrim Fetahu</span></div></footer>
+
+<script>
+{
+ const files=[],MAX=6,$=id=>document.getElementById(id);
+ const input=$('file'),thumbs=$('thumbs'),drop=$('drop');
+ const render=()=>{thumbs.innerHTML='';files.forEach((f,i)=>{const d=document.createElement('div'),im=document.createElement('img'),b=document.createElement('button');im.src=f;im.alt='Photo '+(i+1);b.type='button';b.textContent='×';b.setAttribute('aria-label','Remove photo');b.onclick=()=>{URL.revokeObjectURL(f);files.splice(i,1);render()};d.append(im,b);thumbs.append(d)})};
+ const add=l=>{for(const f of l){if(files.length<MAX&&f.type.startsWith('image/'))files.push(URL.createObjectURL(f))}render()};
+ input.onchange=()=>{add(input.files);input.value=''};
+ ['dragenter','dragover'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.add('over')}));
+ ['dragleave','drop'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.remove('over')}));
+ drop.addEventListener('drop',e=>add(e.dataTransfer.files));
+ $('qf').onsubmit=e=>{e.preventDefault();const nm=$('nm').value.trim(),ph=$('ph').value.trim(),pc=$('pc').value.trim();
+  if(!nm||!ph||!pc){$('err').textContent='Please add your name, phone and ZIP code so we can get back to you.';return}
+  $('err').textContent='';const bub=$('bub');bub.innerHTML='';
+  if(files.length){const p=document.createElement('div');p.className='pics';files.slice(0,3).forEach(f=>{const i=document.createElement('img');i.src=f;i.alt='';p.append(i)});bub.append(p)}
+  const note=$('msg').value.trim();
+  bub.append(document.createTextNode('Job: '+$('job').value+'\nName: '+nm+'\nPhone: '+ph+'\nZIP: '+pc+(note?'\nNote: '+note:'')+'\nPhotos: '+(files.length||'none')));
+  $('qf').style.display='none';$('done').style.display='block';$('done').scrollIntoView({behavior:'smooth',block:'center'})};
+ $('again').onclick=()=>{$('done').style.display='none';$('qf').style.display='block'};
+}
+</script>
+</body></html>
