@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en-US"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gore Concrete, Bellevue OH</title><meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: matter-of-fact builder. IDEA: the spec sheet / cross-section, everything starts below grade.
+   COLOUR: cured-concrete greys + one safety orange. TYPE: Archivo (wide) / IBM Plex Mono labels. LAYOUT: drawing-sheet grid, hard edges. */
+:root{color-scheme:light;--bg:#eceae6;--ink:#1b1c1d;--mut:#5b5e61;--line:#cfccc6;--card:#f7f6f3;--soft:#f7f6f3;--acc:#e8590c;--onacc:#fff;--dk:#232527}
+*{box-sizing:border-box;min-width:0}body{margin:0;font:17px/1.6 Archivo,system-ui,sans-serif;color:var(--ink);background:var(--bg);overflow-x:clip}
+h1,h2,h3{font-family:Archivo,sans-serif;font-stretch:118%;font-weight:800;line-height:1;margin:0;letter-spacing:-.01em;text-transform:uppercase;text-wrap:balance}
+a{color:inherit}.w{max-width:1200px;margin:0 auto;padding:0 max(5vw,16px)}
+.mono{font:500 12px/1.4 'IBM Plex Mono',monospace;letter-spacing:.08em;text-transform:uppercase}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.qf{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(18px,3vw,28px)}
+.drop{display:block;border:2px dashed var(--acc);border-radius:14px;padding:24px;text-align:center;cursor:pointer;background:var(--soft)}
+.drop.over{filter:brightness(.96)}
+.drop svg{width:40px;height:40px;stroke:var(--acc);fill:none;stroke-width:1.7}
+.drop b{display:block;margin-top:6px}.drop small{color:var(--mut)}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(70px,1fr));gap:8px;margin-top:10px}
+.thumbs div{position:relative;aspect-ratio:1;border-radius:10px;overflow:hidden;background:#ccc}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.thumbs button{position:absolute;top:4px;right:4px;width:24px;height:24px;border-radius:50%;border:0;background:rgba(0,0,0,.65);color:#fff;cursor:pointer}
+.qf label{display:block;font-size:14px;font-weight:600;margin-top:14px}
+.qf input,.qf select,.qf textarea{width:100%;margin-top:6px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font:16px inherit;font-family:inherit;background:var(--bg);color:var(--ink)}
+.qf textarea{min-height:84px;resize:vertical}
+.qf input:focus,.qf select:focus,.qf textarea:focus{outline:2px solid var(--acc);outline-offset:1px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.two label{margin-top:14px}
+.err{color:#c0262d;font-size:14px;min-height:1.2em;margin-top:10px}
+.send{width:100%;margin-top:14px;min-height:50px;border:0;border-radius:12px;background:var(--acc);color:var(--onacc);font:700 16px inherit;font-family:inherit;cursor:pointer}
+.done{display:none}
+.phone{margin:16px auto 0;max-width:320px;background:#0b141a;border-radius:22px;padding:14px;color:#e9edef;font-size:14px}
+.phone .top{display:flex;gap:10px;align-items:center;padding-bottom:10px;border-bottom:1px solid #22303a;margin-bottom:12px}
+.phone .av{width:30px;height:30px;border-radius:50%;background:var(--acc);color:var(--onacc);display:grid;place-items:center;font-weight:700}
+.bub{background:#005c4b;border-radius:10px 10px 2px 10px;padding:10px 12px;white-space:pre-wrap;line-height:1.45}
+.bub .pics{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-bottom:8px}
+.bub .pics img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px}
+.again{margin-top:14px;min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 15px inherit;font-family:inherit;cursor:pointer}
+@media(max-width:520px){.two{grid-template-columns:1fr}}
+.qf,.drop,.qf input,.qf select,.qf textarea,.send{border-radius:4px!important}
+.hd{background:var(--dk);color:#ecebe8;background-image:linear-gradient(#ffffff0a 1px,transparent 1px),linear-gradient(90deg,#ffffff0a 1px,transparent 1px);background-size:32px 32px}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:70px;border-bottom:1px solid #ffffff1f}
+.lg{text-decoration:none;font:800 22px Archivo,sans-serif;font-stretch:125%;text-transform:uppercase;letter-spacing:.02em}
+.lg span{color:var(--acc)}
+.cta{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border-radius:4px;background:var(--acc);color:var(--onacc);font-weight:700;text-decoration:none;white-space:nowrap}
+.cta.line{background:transparent;border:1.5px solid #ffffff55;color:#fff}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center;padding:clamp(40px,7vw,96px) 0}
+.hero .mono{color:#a4a7aa;margin-bottom:20px}
+.hero h1{font-size:clamp(40px,6vw,80px)}
+.hero h1 span{color:var(--acc)}
+.hero p{color:#c2c4c6;font-size:19px;max-width:30em;margin:22px 0 30px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.dwg{width:100%;height:auto;display:block;border:1px solid #ffffff26;background:#1d1f21}
+@media(max-width:860px){.hero{grid-template-columns:1fr}}
+.sec{padding:clamp(56px,8vw,100px) 0}
+.sec h2{font-size:clamp(30px,4vw,50px)}
+.lead{color:var(--mut);max-width:36em;margin:16px 0 0;font-size:18px}
+.sheet{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1.5px solid var(--ink);margin-top:40px;background:var(--card)}
+.sheet div{padding:24px;border-right:1.5px solid var(--ink)}.sheet div:last-child{border-right:0}
+.sheet .mono{color:var(--acc);display:block;margin-bottom:28px}
+.sheet h3{font-size:20px;margin-bottom:10px}.sheet p{margin:0;color:var(--mut);font-size:16px}
+@media(max-width:900px){.sheet{grid-template-columns:repeat(2,minmax(0,1fr))}.sheet div:nth-child(2){border-right:0}.sheet div:nth-child(-n+2){border-bottom:1.5px solid var(--ink)}}
+@media(max-width:520px){.sheet{grid-template-columns:1fr}.sheet div{border-right:0;border-bottom:1.5px solid var(--ink)}.sheet div:last-child{border-bottom:0}}
+.stamp{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(18px,4vw,40px);align-items:center;margin-top:24px;border:1.5px solid var(--ink);padding:clamp(20px,3vw,32px);background:var(--card)}
+.stamp .big{font:800 clamp(44px,7vw,84px)/.9 Archivo,sans-serif;font-stretch:125%;color:var(--acc)}
+.stamp p{margin:6px 0 0;color:var(--mut)}
+@media(max-width:520px){.stamp{grid-template-columns:1fr}}
+.est{background:var(--card);border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink)}
+.est .qf{background:#fff}
+.eg{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(24px,5vw,56px);align-items:start}
+.eg ol{padding-left:20px;margin:22px 0 0}.eg li{margin-bottom:10px}
+@media(max-width:820px){.eg{grid-template-columns:1fr}}
+.tb{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1.5px solid var(--ink);background:var(--card)}
+.tb div{padding:22px;border-right:1.5px solid var(--ink)}.tb div:last-child{border-right:0}
+.tb .mono{color:var(--mut);display:block;margin-bottom:8px}
+@media(max-width:820px){.tb{grid-template-columns:1fr}.tb div{border-right:0;border-bottom:1.5px solid var(--ink)}.tb div:last-child{border-bottom:0}}
+footer{background:var(--dk);color:#a4a7aa;padding:32px 0 40px;font-size:14px}
+</style></head><body>
+<div style="background:#111;color:#eee;font:13px/1.4 system-ui,sans-serif;text-align:center;padding:8px 14px"><b style="color:#fde68a">Demo</b> made for Gore Concrete by Valtrim Fetahu, to show what your website could look like. Not your official site.</div>
+<header class="hd"><div class="w">
+ <div class="nav"><a class="lg" href="#top">Gore <span>Concrete</span></a><a class="cta" href="tel:+14194838805">(419) 483-8805</a></div>
+ <div class="hero" id="top">
+  <div>
+   <div class="mono">Bellevue, Ohio · Sandusky County</div>
+   <h1>Every house starts <span>below grade.</span></h1>
+   <p>Gore Concrete pours foundations for new homes and additions around Bellevue and Fremont. Send your plans or a photo of the lot and Dawson will get back to you with a price.</p>
+   <div class="btns"><a class="cta" href="#estimate">Send photos for an estimate</a><a class="cta line" href="tel:+14194838805">Call Dawson</a></div>
+  </div>
+  <svg class="dwg" viewBox="0 0 480 340" role="img" aria-label="Drawing of a poured concrete foundation wall and footing in cross-section">
+   <g font-family="IBM Plex Mono,monospace" font-size="11" fill="#a4a7aa">
+    <text x="20" y="30">SECTION A-A</text><text x="20" y="46" fill="#e8590c">POURED WALL</text>
+    <text x="360" y="128">GRADE</text>
+   </g>
+   <path d="M20 120h440" stroke="#6b6e71" stroke-dasharray="6 6"/>
+   <path d="M20 120c40 0 80 2 140 0v200H20z" fill="#2c2a26"/>
+   <path d="M300 120h160v200H300z" fill="#2c2a26"/>
+   <g fill="#3a3734"><circle cx="50" cy="180" r="3"/><circle cx="90" cy="230" r="2"/><circle cx="130" cy="160" r="2.5"/><circle cx="340" cy="200" r="3"/><circle cx="420" cy="250" r="2"/><circle cx="380" cy="150" r="2.5"/></g>
+   <rect x="196" y="70" width="64" height="210" fill="#8e8b85"/>
+   <rect x="160" y="280" width="136" height="40" fill="#a19e98"/>
+   <g stroke="#e8590c" stroke-width="2"><path d="M212 90v180M244 90v180M176 300h104"/></g>
+   <g stroke="#ecebe8" stroke-width="1" fill="none"><path d="M196 56h64M196 50v12M260 50v12"/><path d="M304 70v210M298 70h12M298 280h12"/></g>
+   <g font-family="IBM Plex Mono,monospace" font-size="11" fill="#ecebe8"><text x="208" y="46">WALL</text><text x="314" y="180">HEIGHT</text><text x="186" y="334" fill="#a4a7aa">FOOTING</text></g>
+  </svg>
+ </div>
+</div></header>
+
+<section class="sec"><div class="w">
+ <div class="mono" style="color:var(--acc)">01 · Scope</div>
+ <h2 style="margin-top:12px">What Gore Concrete pours</h2>
+ <p class="lead">Poured concrete foundation and structure work, for builders and for homeowners.</p>
+ <div class="sheet">
+  <div><span class="mono">A</span><h3>New homes</h3><p>Foundations for new construction, from footings to walls.</p></div>
+  <div><span class="mono">B</span><h3>Additions</h3><p>Foundations for additions and changes to an existing house.</p></div>
+  <div><span class="mono">C</span><h3>Repairs</h3><p>Repair work on existing concrete foundations.</p></div>
+  <div><span class="mono">D</span><h3>Builders</h3><p>Send the plans and the schedule, and get a price back.</p></div>
+ </div>
+ <div class="stamp">
+  <div class="big">CFA</div>
+  <div><b style="font-size:20px">Member of the Concrete Foundations Association since 2020.</b><p>The national association for poured concrete foundation contractors.</p></div>
+ </div>
+</div></section>
+
+<section class="sec est" id="estimate"><div class="w eg">
+ <div>
+  <div class="mono" style="color:var(--acc)">02 · Estimate</div>
+  <h2 style="margin-top:12px">Send photos for a free estimate</h2>
+  <p class="lead">Plans, a photo of the lot or a picture of the crack. Whatever you have is a good start.</p>
+  <ol><li>Add photos of the site or your house plans.</li><li>Pick the kind of job and add your ZIP code.</li><li>Dawson calls you back about the job.</li></ol>
+  <p style="margin-top:20px">Rather talk? Call <a href="tel:+14194838805"><b>(419) 483-8805</b></a></p>
+ </div>
+ <div>
+<form class="qf" id="qf" novalidate>
+ <label class="drop" id="drop" for="file" style="margin-top:0">
+  <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h3l2-3h6l2 3h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg>
+  <b>Add photos of the site or your plans</b><small>Tap to take or choose photos, up to 6</small>
+ </label>
+ <input id="file" type="file" accept="image/*" multiple hidden>
+ <div class="thumbs" id="thumbs"></div>
+ <label>What do you need?<select id="job"><option>Foundation for a new home</option><option>Addition foundation</option><option>Foundation repair</option><option>Other concrete work</option></select></label>
+ <div class="two">
+  <label>Your name<input id="nm" autocomplete="name" placeholder="e.g. Sarah"></label>
+  <label>Phone<input id="ph" type="tel" autocomplete="tel" placeholder="(419) ..."></label>
+ </div>
+ <label>ZIP code<input id="pc" autocomplete="postal-code" inputmode="numeric" placeholder="e.g. 44811"></label>
+ <label>Anything else? (optional)<textarea id="msg" placeholder="e.g. New house going up this spring, full basement"></textarea></label>
+ <div class="err" id="err"></div>
+ <button class="send" type="submit">Send photos for a free estimate</button>
+</form>
+<div class="done qf" id="done">
+ <b style="font-size:20px">Sent. Here's what Dawson would get:</b>
+ <p style="color:var(--mut);margin:6px 0 0;font-size:14px">This is a demo, so nothing was actually sent. On the live site it arrives on Dawson's phone right away, photos included.</p>
+ <div class="phone"><div class="top"><div class="av">✓</div><div><b>New estimate request</b><br><small style="color:#8696a0">from your website</small></div></div><div class="bub" id="bub"></div></div>
+ <button class="again" id="again" type="button">Try it again</button>
+</div>
+ </div>
+</div></section>
+
+<section class="sec"><div class="w">
+ <div class="tb">
+  <div><span class="mono">Office</span>2000 County Road 292<br>Bellevue, OH 44811</div>
+  <div><span class="mono">Area</span>Bellevue, Fremont and Sandusky County</div>
+  <div><span class="mono">Contact</span><a href="tel:+14194838805">(419) 483-8805</a><br><span style="color:var(--mut)">goreconcretebilling@gmail.com</span></div>
+ </div>
+</div></section>
+<footer><div class="w">Gore Concrete LLC · Bellevue, OH · Demo website by Valtrim Fetahu</div></footer>
+<script>
+{
+ const files=[],MAX=6,$=id=>document.getElementById(id);
+ const input=$('file'),thumbs=$('thumbs'),drop=$('drop');
+ const render=()=>{thumbs.innerHTML='';files.forEach((f,i)=>{const d=document.createElement('div'),im=document.createElement('img'),b=document.createElement('button');im.src=f;im.alt='Site photo '+(i+1);b.type='button';b.textContent='×';b.setAttribute('aria-label','Remove photo');b.onclick=()=>{URL.revokeObjectURL(f);files.splice(i,1);render()};d.append(im,b);thumbs.append(d)})};
+ const add=l=>{for(const f of l){if(files.length<MAX&&f.type.startsWith('image/'))files.push(URL.createObjectURL(f))}render()};
+ input.onchange=()=>{add(input.files);input.value=''};
+ ['dragenter','dragover'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.add('over')}));
+ ['dragleave','drop'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.remove('over')}));
+ drop.addEventListener('drop',e=>add(e.dataTransfer.files));
+ $('qf').onsubmit=e=>{e.preventDefault();const nm=$('nm').value.trim(),ph=$('ph').value.trim(),pc=$('pc').value.trim();
+  if(!nm||!ph||!pc){$('err').textContent='Please add your name, phone and ZIP code so we can get back to you.';return}
+  $('err').textContent='';const bub=$('bub');bub.innerHTML='';
+  if(files.length){const p=document.createElement('div');p.className='pics';files.slice(0,3).forEach(f=>{const i=document.createElement('img');i.src=f;i.alt='';p.append(i)});bub.append(p)}
+  const note=$('msg').value.trim();
+  bub.append(document.createTextNode('Job: '+$('job').value+'\nName: '+nm+'\nPhone: '+ph+'\nZIP: '+pc+(note?'\nNote: '+note:'')+'\nPhotos: '+(files.length||'none')));
+  $('qf').style.display='none';$('done').style.display='block';$('done').scrollIntoView({behavior:'smooth',block:'center'})};
+ $('again').onclick=()=>{$('done').style.display='none';$('qf').style.display='block'};
+}
+</script>
+</body></html>
