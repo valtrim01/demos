@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en-US"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jason's Truck & Auto Body · Aberdeen, SD</title><meta name="robots" content="noindex,nofollow"><meta name="description" content="Demo website made for Jason's Truck & Auto Body by Valtrim Fetahu.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<style>
+
+:root{color-scheme:dark;--bg:#121416;--ink:#eef0f2;--mut:#a3a9b0;--line:#2a2e33;--card:#1a1d20;--soft:#1e1416;--acc:#d6372b;--onacc:#fff;--dk:#0b0c0d}
+*{box-sizing:border-box;min-width:0}body{margin:0;font:17px/1.6 Barlow,system-ui,sans-serif;color:var(--ink);background:var(--bg);overflow-x:clip}
+h1,h2,h3{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:700;line-height:.95;margin:0;text-transform:uppercase;letter-spacing:.005em;text-wrap:balance}
+a{color:inherit}.w{max-width:1180px;margin:0 auto;padding:0 max(5vw,16px)}
+:focus-visible{outline:3px solid #ff8a80;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:68px;border-bottom:1px solid var(--line)}
+.lg{font:700 22px 'Barlow Condensed',sans-serif;text-transform:uppercase;text-decoration:none;letter-spacing:.02em}
+.lg span{color:var(--acc)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;border-radius:6px;background:var(--acc);color:var(--onacc);font-weight:600;text-decoration:none;white-space:nowrap;transition:background .2s}
+.btn:hover{background:#b52b21}.btn.o{background:transparent;border:1px solid #3d434a;color:var(--ink)}.btn.o:hover{background:var(--card)}
+.nav .btn{min-height:42px;padding:0 16px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center;padding-block:clamp(40px,7vw,96px)}
+.k{font-size:14px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);margin:0 0 16px}
+.hero h1{font-size:clamp(50px,7vw,100px)}.hero h1 em{font-style:normal;color:var(--acc)}
+.hero p{color:var(--mut);font-size:19px;margin:20px 0 28px;max-width:28em}
+.acts{display:flex;gap:10px;flex-wrap:wrap}
+.rate{display:flex;align-items:center;gap:12px;margin-top:28px;color:var(--mut);font-size:15px}.rate b{font:700 34px 'Barlow Condensed',sans-serif;color:var(--ink)}.rate i{color:#f5b301;font-style:normal;letter-spacing:2px}
+.bench{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(16px,3vw,28px);background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:28px 28px;background-position:-1px -1px}
+.bench svg{width:100%;height:auto;display:block}
+.bench .cap{display:flex;justify-content:space-between;font-size:13px;color:var(--mut);margin-top:10px}
+.sec{padding-block:clamp(56px,8vw,104px);border-top:1px solid var(--line)}.sec h2{font-size:clamp(38px,5vw,64px);margin-bottom:14px}
+.lead{color:var(--mut);max-width:34em;margin:0 0 34px}
+.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.svc div{background:var(--bg);padding:26px}.svc em{font-style:normal;color:var(--acc);font:700 15px 'Barlow Condensed','Arial Narrow',sans-serif;letter-spacing:.1em}
+.svc h3{font-size:28px;margin:10px 0 8px}.svc p{margin:0;color:var(--mut);font-size:16px}
+.est{background:var(--soft)}
+.eg{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,64px);align-items:start}
+.eg ol{padding-left:20px;margin:20px 0 0;color:var(--mut)}.eg li{margin-bottom:10px}
+.qf{background:var(--card)!important}.qf input,.qf select,.qf textarea{background:#111315!important}
+.drop{background:#24171a!important}.drop small{color:var(--mut)}
+.info{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,36px)}
+.info h3{font-size:26px;margin-bottom:8px}.info p{margin:0;color:var(--mut)}
+footer{background:var(--dk);color:var(--mut);padding:28px 0 40px;font-size:14px;border-top:1px solid var(--line)}
+@media(max-width:900px){.hero,.eg{grid-template-columns:1fr}.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.info{grid-template-columns:1fr}}
+@media(max-width:520px){.svc{grid-template-columns:1fr}.nav .hide{display:none}.lg{font-size:18px;line-height:1.05}.nav .btn{padding:0 12px;font-size:15px}}
+
+.qf{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(18px,3vw,28px)}
+.drop{display:block;border:2px dashed var(--acc);border-radius:14px;padding:24px;text-align:center;cursor:pointer;background:var(--soft)}
+.drop.over{filter:brightness(.96)}
+.drop svg{width:40px;height:40px;stroke:var(--acc);fill:none;stroke-width:1.7}
+.drop b{display:block;margin-top:6px}.drop small{color:var(--mut)}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(70px,1fr));gap:8px;margin-top:10px}
+.thumbs div{position:relative;aspect-ratio:1;border-radius:10px;overflow:hidden;background:#ccc}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.thumbs button{position:absolute;top:4px;right:4px;width:24px;height:24px;border-radius:50%;border:0;background:rgba(0,0,0,.65);color:#fff;cursor:pointer}
+.qf label{display:block;font-size:14px;font-weight:600;margin-top:14px}
+.qf input,.qf select,.qf textarea{width:100%;margin-top:6px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font:16px inherit;font-family:inherit;background:var(--bg);color:var(--ink)}
+.qf textarea{min-height:84px;resize:vertical}
+.qf input:focus,.qf select:focus,.qf textarea:focus{outline:2px solid var(--acc);outline-offset:1px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.two label{margin-top:14px}
+.err{color:#c0262d;font-size:14px;min-height:1.2em;margin-top:10px}
+.send{width:100%;margin-top:14px;min-height:50px;border:0;border-radius:12px;background:var(--acc);color:var(--onacc);font:700 16px inherit;font-family:inherit;cursor:pointer}
+.done{display:none}
+.phone{margin:16px auto 0;max-width:320px;background:#0b141a;border-radius:22px;padding:14px;color:#e9edef;font-size:14px}
+.phone .top{display:flex;gap:10px;align-items:center;padding-bottom:10px;border-bottom:1px solid #22303a;margin-bottom:12px}
+.phone .av{width:30px;height:30px;border-radius:50%;background:var(--acc);color:var(--onacc);display:grid;place-items:center;font-weight:700}
+.bub{background:#005c4b;border-radius:10px 10px 2px 10px;padding:10px 12px;white-space:pre-wrap;line-height:1.45}
+.bub .pics{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-bottom:8px}
+.bub .pics img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px}
+.again{margin-top:14px;min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 15px inherit;font-family:inherit;cursor:pointer}
+@media(max-width:520px){.two{grid-template-columns:1fr}}
+
+</style></head><body>
+<div style="background:#111;color:#eee;font:13px/1.4 system-ui,sans-serif;text-align:center;padding:8px 14px"><b style="color:#fde68a">Demo</b> made for Jason's Truck &amp; Auto Body by Valtrim Fetahu, to show what your website could look like. Not your official site.</div>
+
+<header class="w"><nav class="nav" aria-label="Main"><a class="lg" href="#top">Jason's <span>Truck &amp; Auto Body</span></a><a class="btn" href="tel:+16052295842"><span class="hide">Call&nbsp;</span>(605) 229-5842</a></nav></header>
+<main id="top">
+<section class="w hero">
+ <div>
+  <p class="k">Aberdeen, South Dakota</p>
+  <h1>Pickups and cars, <em>put back straight.</em></h1>
+  <p>Truck and auto body repair on 10th Ave SW in Aberdeen. Send photos of the damage and get a straight answer on what it'll take.</p>
+  <div class="acts"><a class="btn" href="#estimate">Send photos of the damage</a><a class="btn o" href="tel:+16052295842">Call (605) 229-5842</a></div>
+  <div class="rate"><b>4.6</b><i>★</i><span>34 reviews, via Birdeye</span></div>
+ </div>
+ <div class="bench"><svg viewBox="0 0 520 240" role="img" aria-label="Illustration of a pickup truck with marked damage">
+<g fill="none" stroke="#eef0f2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<path d="M30 170V128l18-8 70-6 44-44h120l26 46h160l18 10v44z"/>
+<path d="M172 80h76l22 40H160z"/><path d="M276 120v50M330 116v54"/>
+<circle cx="110" cy="178" r="30" fill="#121416"/><circle cx="110" cy="178" r="12"/>
+<circle cx="410" cy="178" r="30" fill="#121416"/><circle cx="410" cy="178" r="12"/></g>
+<g fill="#d6372b"><circle cx="470" cy="146" r="7"/><circle cx="300" cy="140" r="7"/><circle cx="60" cy="140" r="7"/></g>
+<g fill="none" stroke="#d6372b" stroke-width="2"><path d="M470 146l20-60M300 140l-10-110M60 140l-14-90"/></g>
+<g font-family="Barlow Condensed,sans-serif" font-weight="700" font-size="17" fill="#eef0f2">
+<text x="454" y="78">BED</text><text x="248" y="24">DOOR</text><text x="16" y="42">FENDER</text></g></svg><div class="cap"><span>Damage write-up</span><span>Example</span></div></div>
+</section>
+
+<section class="sec"><div class="w">
+ <h2>Body work for what you drive</h2>
+ <p class="lead">It's in the name: trucks as well as cars. Bring in the daily driver or the work pickup.</p>
+ <div class="svc">
+  <div><em>01</em><h3>Truck body</h3><p>Beds, doors, fenders and panels on pickups and trucks.</p></div>
+  <div><em>02</em><h3>Auto body</h3><p>Body repair for cars, SUVs and minivans.</p></div>
+  <div><em>03</em><h3>Collision damage</h3><p>Fender-benders and bigger hits, repaired.</p></div>
+  <div><em>04</em><h3>Dents &amp; panels</h3><p>Dents, creases and damaged panels fixed or replaced.</p></div>
+ </div>
+</div></section>
+
+<section class="sec est" id="estimate"><div class="w eg">
+ <div>
+  <h2>Get an estimate from photos</h2>
+  <p class="lead" style="margin-bottom:0">Skip the extra trip. A few clear photos are usually enough for a first look.</p>
+  <ol><li>One photo of the whole side that's damaged.</li><li>Close-ups of the damage from a couple of angles.</li><li>The shop calls you back with next steps.</li></ol>
+ </div>
+ <div><form class="qf" id="qf" novalidate>
+ <label class="drop" id="drop" for="file" style="margin-top:0">
+  <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h3l2-3h6l2 3h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg>
+  <b>Add photos of the damage</b><small>Tap to take or choose photos, up to 6</small>
+ </label>
+ <input id="file" type="file" accept="image/*" multiple hidden>
+ <div class="thumbs" id="thumbs"></div>
+ <label>What do you need?<select id="job"><option>Truck body repair</option><option>Car body repair</option><option>Collision damage</option><option>Dent or panel</option><option>Something else</option></select></label>
+ <div class="two">
+  <label>Your name<input id="nm" autocomplete="name" placeholder="e.g. Sarah"></label>
+  <label>Phone<input id="ph" type="tel" autocomplete="tel" placeholder="(605) ..."></label>
+ </div>
+ <label>ZIP code<input id="pc" autocomplete="postal-code" inputmode="numeric" placeholder="e.g. 57401"></label>
+ <label>Anything else? (optional)<textarea id="msg" placeholder="e.g. Backed into a post, rear bumper and tailgate"></textarea></label>
+ <div class="err" id="err"></div>
+ <button class="send" type="submit">Send photos for a free estimate</button>
+</form>
+<div class="done qf" id="done">
+ <b style="font-size:20px">Sent. Here's what the shop would get:</b>
+ <p style="color:var(--mut);margin:6px 0 0;font-size:14px">This is a demo, so nothing was actually sent. On the live site it arrives on the shop's phone right away, photos included.</p>
+ <div class="phone"><div class="top"><div class="av">✓</div><div><b>New estimate request</b><br><small style="color:#8696a0">from your website</small></div></div><div class="bub" id="bub"></div></div>
+ <button class="again" id="again" type="button">Try it again</button>
+</div>
+</div>
+</div></section>
+
+<section class="sec"><div class="w info">
+ <div><h3>Shop</h3><p>16 10th Ave SW<br>Aberdeen, SD 57401</p></div>
+ <div><h3>Call</h3><p><a href="tel:+16052295842">(605) 229-5842</a><br>Call for current hours</p></div>
+ <div><h3>Email</h3><p>lien.kf@gmail.com</p></div>
+</div></section>
+</main>
+<footer><div class="w">Jason's Truck &amp; Auto Body · Aberdeen, SD · Demo website by Valtrim Fetahu</div></footer>
+<script>
+{
+ const files=[],MAX=6,$=id=>document.getElementById(id);
+ const input=$('file'),thumbs=$('thumbs'),drop=$('drop');
+ const render=()=>{thumbs.innerHTML='';files.forEach((f,i)=>{const d=document.createElement('div'),im=document.createElement('img'),b=document.createElement('button');im.src=f;im.alt='Damage photo '+(i+1);b.type='button';b.textContent='×';b.setAttribute('aria-label','Remove photo');b.onclick=()=>{URL.revokeObjectURL(f);files.splice(i,1);render()};d.append(im,b);thumbs.append(d)})};
+ const add=l=>{for(const f of l){if(files.length<MAX&&f.type.startsWith('image/'))files.push(URL.createObjectURL(f))}render()};
+ input.onchange=()=>{add(input.files);input.value=''};
+ ['dragenter','dragover'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.add('over')}));
+ ['dragleave','drop'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.remove('over')}));
+ drop.addEventListener('drop',e=>add(e.dataTransfer.files));
+ $('qf').onsubmit=e=>{e.preventDefault();const nm=$('nm').value.trim(),ph=$('ph').value.trim(),pc=$('pc').value.trim();
+  if(!nm||!ph||!pc){$('err').textContent='Please add your name, phone and ZIP code so we can get back to you.';return}
+  $('err').textContent='';const bub=$('bub');bub.innerHTML='';
+  if(files.length){const p=document.createElement('div');p.className='pics';files.slice(0,3).forEach(f=>{const i=document.createElement('img');i.src=f;i.alt='';p.append(i)});bub.append(p)}
+  const note=$('msg').value.trim();
+  bub.append(document.createTextNode('Job: '+$('job').value+'\nName: '+nm+'\nPhone: '+ph+'\nZIP: '+pc+(note?'\nNote: '+note:'')+'\nPhotos: '+(files.length||'none')));
+  $('qf').style.display='none';$('done').style.display='block';$('done').scrollIntoView({behavior:'smooth',block:'center'})};
+ $('again').onclick=()=>{$('done').style.display='none';$('qf').style.display='block'};
+}
+</script>
+</body></html>

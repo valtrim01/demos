@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en-US"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Oliver Concrete · Saginaw, MI</title><meta name="robots" content="noindex,nofollow"><meta name="description" content="Demo website made for Oliver Concrete by Valtrim Fetahu.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@600&display=swap" rel="stylesheet">
+<style>
+
+:root{color-scheme:light;--bg:#efeeeb;--ink:#141414;--mut:#5a5a57;--line:#d4d2cc;--card:#fafaf8;--soft:#f6efe9;--acc:#c2410c;--onacc:#fff;--dk:#18191a}
+*{box-sizing:border-box;min-width:0}body{margin:0;font:16px/1.6 'IBM Plex Sans',system-ui,sans-serif;color:var(--ink);background:var(--bg);overflow-x:clip}
+h1,h2,h3{font-family:Archivo,sans-serif;font-stretch:125%;font-weight:800;line-height:.98;margin:0;letter-spacing:-.02em;text-transform:uppercase;text-wrap:balance}
+a{color:inherit}.w{max-width:1200px;margin:0 auto;padding:0 max(5vw,16px)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.top{background:var(--dk);color:#fff}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:68px}
+.lg{font:800 18px Archivo,sans-serif;font-stretch:125%;text-transform:uppercase;letter-spacing:.02em;text-decoration:none;display:flex;gap:10px;align-items:center}
+.lg i{width:26px;height:26px;background:var(--acc);display:block;clip-path:polygon(0 100%,100% 100%,100% 0)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;background:var(--acc);color:var(--onacc);font-weight:600;text-decoration:none;white-space:nowrap;transition:background .2s}
+.btn:hover{background:#9a3412}.btn.ln{background:transparent;color:inherit;border:1px solid #55575a}.btn.ln:hover{background:#26282a}
+.nav .btn{min-height:42px;padding:0 16px}
+.hero{padding-block:clamp(40px,7vw,90px) clamp(48px,7vw,96px)}
+.hero h1{font-size:clamp(36px,7.2vw,96px)}.hero h1 span{color:var(--acc)}
+.hrow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);margin-top:clamp(28px,4vw,48px);align-items:end}
+.hrow p{color:#c3c4c6;font-size:19px;margin:0 0 24px;max-width:30em}
+.acts{display:flex;gap:10px;flex-wrap:wrap}
+.slab{aspect-ratio:16/9;background:linear-gradient(135deg,#b9b7b1,#a3a19b);position:relative;overflow:hidden}
+.slab::before{content:"";position:absolute;inset:0;background-image:linear-gradient(90deg,transparent calc(50% - 1px),#7e7c77 calc(50% - 1px),#7e7c77 calc(50% + 1px),transparent calc(50% + 1px)),linear-gradient(0deg,transparent calc(50% - 1px),#7e7c77 calc(50% - 1px),#7e7c77 calc(50% + 1px),transparent calc(50% + 1px));background-size:33.4% 50%}
+.slab::after{content:"";position:absolute;inset:0;background:radial-gradient(#0000 60%,#0002),repeating-radial-gradient(circle at 30% 40%,#ffffff10 0 1px,#0000 1px 3px)}
+.slab small{position:absolute;left:12px;bottom:10px;z-index:1;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#2c2c2a;font-weight:600}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #34363a;margin-top:clamp(32px,5vw,56px)}
+.facts div{padding:18px 16px 0 0}.facts b{display:block;font:800 22px Archivo,sans-serif;font-stretch:125%}.facts span{font-size:14px;color:#a9abae}
+.sec{padding-block:clamp(56px,8vw,104px)}.sec h2{font-size:clamp(28px,4.2vw,52px);margin-bottom:14px}
+.lead{color:var(--mut);max-width:36em;margin:0 0 32px;font-size:17px}
+.ledger{border-top:2px solid var(--ink)}
+.ledger div{display:grid;grid-template-columns:70px minmax(0,1fr) minmax(0,1.3fr);gap:16px;padding:22px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.ledger em{font:600 14px 'IBM Plex Mono',monospace;color:var(--acc);font-style:normal}
+.ledger h3{font-size:clamp(18px,2vw,24px)}.ledger p{margin:0;color:var(--mut)}
+.trust{background:var(--card);border-block:1px solid var(--line)}
+.tg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.tg ul{list-style:none;padding:0;margin:0}.tg li{padding:14px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:12px}
+.tg li b{text-align:right}
+.est{background:var(--soft)}
+.eg{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,64px);align-items:start}
+.eg ol{padding-left:20px;margin:20px 0 0}.eg li{margin-bottom:10px}
+.qf,.drop,.qf input,.qf select,.qf textarea,.send,.again,.thumbs div{border-radius:0!important}
+.info{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:var(--line);border:2px solid var(--line)}
+.info div{background:var(--card);padding:26px}.info h3{font-size:18px;margin-bottom:10px}
+footer{background:var(--dk);color:#a9abae;padding:30px 0 40px;font-size:14px}
+@media(max-width:860px){.hrow,.tg,.eg{grid-template-columns:1fr}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div{padding-bottom:16px}.info{grid-template-columns:1fr}}
+@media(max-width:620px){.ledger div{grid-template-columns:44px minmax(0,1fr)}.ledger p{grid-column:2}.nav .hide{display:none}}
+
+.qf{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(18px,3vw,28px)}
+.drop{display:block;border:2px dashed var(--acc);border-radius:14px;padding:24px;text-align:center;cursor:pointer;background:var(--soft)}
+.drop.over{filter:brightness(.96)}
+.drop svg{width:40px;height:40px;stroke:var(--acc);fill:none;stroke-width:1.7}
+.drop b{display:block;margin-top:6px}.drop small{color:var(--mut)}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(70px,1fr));gap:8px;margin-top:10px}
+.thumbs div{position:relative;aspect-ratio:1;border-radius:10px;overflow:hidden;background:#ccc}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.thumbs button{position:absolute;top:4px;right:4px;width:24px;height:24px;border-radius:50%;border:0;background:rgba(0,0,0,.65);color:#fff;cursor:pointer}
+.qf label{display:block;font-size:14px;font-weight:600;margin-top:14px}
+.qf input,.qf select,.qf textarea{width:100%;margin-top:6px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font:16px inherit;font-family:inherit;background:var(--bg);color:var(--ink)}
+.qf textarea{min-height:84px;resize:vertical}
+.qf input:focus,.qf select:focus,.qf textarea:focus{outline:2px solid var(--acc);outline-offset:1px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.two label{margin-top:14px}
+.err{color:#c0262d;font-size:14px;min-height:1.2em;margin-top:10px}
+.send{width:100%;margin-top:14px;min-height:50px;border:0;border-radius:12px;background:var(--acc);color:var(--onacc);font:700 16px inherit;font-family:inherit;cursor:pointer}
+.done{display:none}
+.phone{margin:16px auto 0;max-width:320px;background:#0b141a;border-radius:22px;padding:14px;color:#e9edef;font-size:14px}
+.phone .top{display:flex;gap:10px;align-items:center;padding-bottom:10px;border-bottom:1px solid #22303a;margin-bottom:12px}
+.phone .av{width:30px;height:30px;border-radius:50%;background:var(--acc);color:var(--onacc);display:grid;place-items:center;font-weight:700}
+.bub{background:#005c4b;border-radius:10px 10px 2px 10px;padding:10px 12px;white-space:pre-wrap;line-height:1.45}
+.bub .pics{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-bottom:8px}
+.bub .pics img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px}
+.again{margin-top:14px;min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 15px inherit;font-family:inherit;cursor:pointer}
+@media(max-width:520px){.two{grid-template-columns:1fr}}
+
+</style></head><body>
+<div style="background:#111;color:#eee;font:13px/1.4 system-ui,sans-serif;text-align:center;padding:8px 14px"><b style="color:#fde68a">Demo</b> made for Oliver Concrete by Valtrim Fetahu, to show what your website could look like. Not your official site.</div>
+
+<div class="top"><div class="w">
+<header><nav class="nav" aria-label="Main"><a class="lg" href="#top"><i></i>Oliver Concrete</a><a class="btn" href="tel:+19894820510"><span class="hide">Call&nbsp;</span>(989) 482-0510</a></nav></header>
+<section class="hero" id="top">
+ <h1>Driveways &amp; flatwork, poured in Saginaw <span>since 2011.</span></h1>
+ <div class="hrow">
+  <div><p>Todd Oliver's crew pours, repairs and levels concrete around Saginaw: driveways, garage floors and the grading that goes under them.</p>
+  <div class="acts"><a class="btn" href="#estimate">Send photos for an estimate</a><a class="btn ln" href="tel:+19894820510">Call (989) 482-0510</a></div></div>
+  <div class="slab" role="img" aria-label="Illustration of a concrete slab cut into panels"><small>Control joints, every panel</small></div>
+ </div>
+ <div class="facts"><div><b>2011</b><span>In business since</span></div><div><b>A+</b><span>BBB rating</span></div><div><b>0</b><span>BBB complaints in 3 years</span></div><div><b>HBA</b><span>Great Lakes Bay member</span></div></div>
+</section>
+</div></div>
+<main>
+<section class="sec"><div class="w">
+ <h2>The work</h2>
+ <p class="lead">From breaking out the old slab and grading the base to pouring and sealing the new one.</p>
+ <div class="ledger">
+  <div><em>01</em><h3>Driveways</h3><p>New driveways, replacements and repairs, with the base prepared properly first.</p></div>
+  <div><em>02</em><h3>Flatwork</h3><p>Sidewalks, patios, pads and commercial flatwork.</p></div>
+  <div><em>03</em><h3>Garage floors</h3><p>New garage floors and concrete coatings.</p></div>
+  <div><em>04</em><h3>Repair &amp; leveling</h3><p>Concrete repair, leveling, restoration and sealing.</p></div>
+  <div><em>05</em><h3>Excavating &amp; grading</h3><p>Digging, grading and removal of old concrete, sawing and breaking included.</p></div>
+ </div>
+</div></section>
+
+<section class="sec trust"><div class="w tg">
+ <div><h2>Checked out, on record</h2><p class="lead" style="margin:0">Before you let anyone tear out your driveway, it's fair to look them up. Here's what's public.</p></div>
+ <ul><li><span>Business started</span><b>2011</b></li><li><span>Better Business Bureau</span><b>A+, accredited since 2023</b></li><li><span>Complaints, last 3 years</span><b>None</b></li><li><span>Home Builders Association</span><b>Great Lakes Bay Region member</b></li></ul>
+</div></section>
+
+<section class="sec est" id="estimate"><div class="w eg">
+ <div>
+  <h2>Price it from photos</h2>
+  <p class="lead" style="margin-bottom:0">Cracked driveway, sunken walk, new pad? A few photos are usually enough to get started.</p>
+  <ol><li>Photograph the whole area, then the worst spots.</li><li>Put something in the shot for scale if you can.</li><li>Todd gets back to you with a price.</li></ol>
+  <p style="margin-top:20px">Rather talk? Call <a href="tel:+19894820510"><b>(989) 482-0510</b></a></p>
+ </div>
+ <div><form class="qf" id="qf" novalidate>
+ <label class="drop" id="drop" for="file" style="margin-top:0">
+  <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h3l2-3h6l2 3h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg>
+  <b>Add photos of the concrete</b><small>Tap to take or choose photos, up to 6</small>
+ </label>
+ <input id="file" type="file" accept="image/*" multiple hidden>
+ <div class="thumbs" id="thumbs"></div>
+ <label>What do you need?<select id="job"><option>New driveway</option><option>Driveway repair</option><option>Patio or sidewalk</option><option>Garage floor</option><option>Leveling or repair</option><option>Something else</option></select></label>
+ <div class="two">
+  <label>Your name<input id="nm" autocomplete="name" placeholder="e.g. Sarah"></label>
+  <label>Phone<input id="ph" type="tel" autocomplete="tel" placeholder="(989) ..."></label>
+ </div>
+ <label>ZIP code<input id="pc" autocomplete="postal-code" inputmode="numeric" placeholder="e.g. 48609"></label>
+ <label>Anything else? (optional)<textarea id="msg" placeholder="e.g. Driveway is cracked and sinking by the garage"></textarea></label>
+ <div class="err" id="err"></div>
+ <button class="send" type="submit">Send photos for a free estimate</button>
+</form>
+<div class="done qf" id="done">
+ <b style="font-size:20px">Sent. Here's what Todd would get:</b>
+ <p style="color:var(--mut);margin:6px 0 0;font-size:14px">This is a demo, so nothing was actually sent. On the live site it arrives on Todd's phone right away, photos included.</p>
+ <div class="phone"><div class="top"><div class="av">✓</div><div><b>New estimate request</b><br><small style="color:#8696a0">from your website</small></div></div><div class="bub" id="bub"></div></div>
+ <button class="again" id="again" type="button">Try it again</button>
+</div>
+</div>
+</div></section>
+
+<section class="sec"><div class="w info">
+ <div><h3>Where</h3>Saginaw, MI 48609<br><span style="color:var(--mut)">Saginaw and the Great Lakes Bay area</span></div>
+ <div><h3>Call</h3><a href="tel:+19894820510">(989) 482-0510</a></div>
+ <div><h3>Email</h3><span style="overflow-wrap:anywhere">toddoliver84@yahoo.com</span></div>
+</div></section>
+</main>
+<footer><div class="w">Oliver Concrete · Saginaw, MI · Demo website by Valtrim Fetahu</div></footer>
+<script>
+{
+ const files=[],MAX=6,$=id=>document.getElementById(id);
+ const input=$('file'),thumbs=$('thumbs'),drop=$('drop');
+ const render=()=>{thumbs.innerHTML='';files.forEach((f,i)=>{const d=document.createElement('div'),im=document.createElement('img'),b=document.createElement('button');im.src=f;im.alt='Concrete photo '+(i+1);b.type='button';b.textContent='×';b.setAttribute('aria-label','Remove photo');b.onclick=()=>{URL.revokeObjectURL(f);files.splice(i,1);render()};d.append(im,b);thumbs.append(d)})};
+ const add=l=>{for(const f of l){if(files.length<MAX&&f.type.startsWith('image/'))files.push(URL.createObjectURL(f))}render()};
+ input.onchange=()=>{add(input.files);input.value=''};
+ ['dragenter','dragover'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.add('over')}));
+ ['dragleave','drop'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.remove('over')}));
+ drop.addEventListener('drop',e=>add(e.dataTransfer.files));
+ $('qf').onsubmit=e=>{e.preventDefault();const nm=$('nm').value.trim(),ph=$('ph').value.trim(),pc=$('pc').value.trim();
+  if(!nm||!ph||!pc){$('err').textContent='Please add your name, phone and ZIP code so we can get back to you.';return}
+  $('err').textContent='';const bub=$('bub');bub.innerHTML='';
+  if(files.length){const p=document.createElement('div');p.className='pics';files.slice(0,3).forEach(f=>{const i=document.createElement('img');i.src=f;i.alt='';p.append(i)});bub.append(p)}
+  const note=$('msg').value.trim();
+  bub.append(document.createTextNode('Job: '+$('job').value+'\nName: '+nm+'\nPhone: '+ph+'\nZIP: '+pc+(note?'\nNote: '+note:'')+'\nPhotos: '+(files.length||'none')));
+  $('qf').style.display='none';$('done').style.display='block';$('done').scrollIntoView({behavior:'smooth',block:'center'})};
+ $('again').onclick=()=>{$('done').style.display='none';$('qf').style.display='block'};
+}
+</script>
+</body></html>
