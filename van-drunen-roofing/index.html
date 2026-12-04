@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en-US"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Van Drunen Roofing · Munster, Indiana</title><meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* DESIGN
+   Voice: quiet confidence. Let 64 five-star reviews do the talking. Idea: product-launch layout, one huge
+   number, then customers' words. Colour: white #fff and mist #f5f5f7 surfaces, graphite #1d1d1f text,
+   grey #6e6e73 secondary, brick #9e3a26 for actions and the star line only. Type: Manrope 800 display,
+   500 body; scale 14/17/21/28/44/72/120. Spacing 8-based, sections 112/64. Radius 18px cards, 999px buttons, no shadows. */
+:root{color-scheme:light;--bg:#fff;--ink:#1d1d1f;--mut:#6e6e73;--line:#e3e3e6;--card:#fff;--soft:#f5f5f7;--acc:#9e3a26;--onacc:#fff;--dk:#1d1d1f}
+*{box-sizing:border-box;min-width:0}body{margin:0;font:500 17px/1.6 Manrope,system-ui,sans-serif;color:var(--ink);background:var(--bg);overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-weight:800;line-height:1.04;margin:0;letter-spacing:-.035em;text-wrap:balance}
+a{color:inherit}.w{max-width:1080px;margin:0 auto;padding:0 max(5vw,16px)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.qf{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(18px,3vw,30px)}
+.drop{display:block;border:2px dashed #d7b4aa;border-radius:14px;padding:24px;text-align:center;cursor:pointer;background:#fbf4f2}
+.drop.over{filter:brightness(.96)}
+.drop svg{width:40px;height:40px;stroke:var(--acc);fill:none;stroke-width:1.7}
+.drop b{display:block;margin-top:6px}.drop small{color:var(--mut)}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(70px,1fr));gap:8px;margin-top:10px}
+.thumbs div{position:relative;aspect-ratio:1;border-radius:10px;overflow:hidden;background:#ccc}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.thumbs button{position:absolute;top:4px;right:4px;width:24px;height:24px;border-radius:50%;border:0;background:rgba(0,0,0,.65);color:#fff;cursor:pointer}
+.qf label{display:block;font-size:14px;font-weight:700;margin-top:14px}
+.qf input,.qf select,.qf textarea{width:100%;margin-top:6px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;font:500 16px inherit;font-family:inherit;background:var(--soft);color:var(--ink)}
+.qf textarea{min-height:84px;resize:vertical}
+.qf input:focus,.qf select:focus,.qf textarea:focus{outline:2px solid var(--acc);outline-offset:1px;background:#fff}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.two label{margin-top:14px}
+.err{color:#b4232a;font-size:14px;min-height:1.2em;margin-top:10px}
+.send{width:100%;margin-top:14px;min-height:52px;border:0;border-radius:999px;background:var(--acc);color:var(--onacc);font:700 16px inherit;font-family:inherit;cursor:pointer}
+.send:hover{background:#86301f}
+.done{display:none}
+.phone{margin:16px auto 0;max-width:320px;background:#0b141a;border-radius:22px;padding:14px;color:#e9edef;font-size:14px}
+.phone .top{display:flex;gap:10px;align-items:center;padding-bottom:10px;border-bottom:1px solid #22303a;margin-bottom:12px}
+.phone .av{width:30px;height:30px;border-radius:50%;background:var(--acc);color:var(--onacc);display:grid;place-items:center;font-weight:700}
+.bub{background:#005c4b;border-radius:10px 10px 2px 10px;padding:10px 12px;white-space:pre-wrap;line-height:1.45}
+.bub .pics{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-bottom:8px}
+.bub .pics img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px}
+.again{margin-top:14px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 15px inherit;font-family:inherit;cursor:pointer}
+@media(max-width:520px){.two{grid-template-columns:1fr}}
+
+.nav{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.86);backdrop-filter:saturate(180%) blur(16px);-webkit-backdrop-filter:saturate(180%) blur(16px);border-bottom:1px solid var(--line)}
+.nav .w{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:58px}
+.lg{font-weight:800;font-size:18px;letter-spacing:-.02em;text-decoration:none}
+.nav a.t{font-size:15px;font-weight:700;color:var(--acc);text-decoration:none;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:999px;background:var(--acc);color:#fff;font-weight:700;text-decoration:none;white-space:nowrap}
+.btn:hover{background:#86301f}
+.btn.q{background:transparent;color:var(--acc);padding:0 8px}
+.btn.q:hover{background:transparent;text-decoration:underline}
+.hero{padding-block:clamp(56px,9vw,120px) clamp(40px,6vw,72px)}
+.eyebrow{font-size:15px;font-weight:700;color:var(--acc)}
+.hero h1{font-size:clamp(44px,7.4vw,92px);max-width:11em;margin-top:14px}
+.hero h1 span{color:var(--mut)}
+.hero p{font-size:clamp(19px,2vw,22px);color:var(--mut);max-width:30em;margin:22px 0 30px}
+.btns{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.stat{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center;background:var(--soft);border-radius:28px;padding:clamp(28px,5vw,56px)}
+.stat .n{font-size:clamp(96px,16vw,200px);font-weight:800;line-height:.8;letter-spacing:-.06em}
+.stars{display:flex;gap:4px;margin-bottom:12px}.stars svg{width:26px;height:26px;fill:var(--acc)}
+.stat h2{font-size:clamp(26px,3.2vw,38px)}.stat p{color:var(--mut);margin:10px 0 0;max-width:28em}
+@media(max-width:700px){.stat{grid-template-columns:1fr}}
+</style></head><body>
+<div style="background:#111;color:#eee;font:13px/1.4 system-ui,sans-serif;text-align:center;padding:8px 14px"><b style="color:#fde68a">Demo</b> made for Van Drunen Roofing by Valtrim Fetahu, to show what your website could look like. Not your official site.</div>
+
+<header class="nav"><div class="w"><a class="lg" href="#top">Van Drunen Roofing</a><a class="t" href="tel:+12198361788">(219) 836-1788</a></div></header>
+
+<main id="top">
+<section class="w hero">
+ <div class="eyebrow">Munster, Indiana</div>
+ <h1>Honest roofs. <span>No high-pressure sales.</span></h1>
+ <p>That's how Munster homeowners describe Van Drunen Roofing. New roofs, repairs, gutters, soffit and fascia. One customer planned for two days on install; it took one.</p>
+ <div class="btns"><a class="btn" href="#estimate">Send photos for an estimate</a><a class="btn q" href="tel:+12198361788">Or call (219) 836-1788 ›</a></div>
+</section>
+
+<section class="w">
+ <div class="stat">
+  <div class="n">64</div>
+  <div>
+   <div class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div>
+   <h2>Google reviews, rated 5.0.</h2>
+   <p>All of that without a website. Here's what people wrote.</p>
+  </div>
+ </div>
+</section>
+
+<style>
+.sec{padding:clamp(64px,10vw,112px) 0}.sec h2.h{font-size:clamp(34px,4.6vw,56px)}
+.lead{color:var(--mut);font-size:19px;max-width:34em;margin:14px 0 36px}
+.wall{columns:3 300px;column-gap:16px}
+.wall figure{break-inside:avoid;margin:0 0 16px;background:var(--soft);border-radius:20px;padding:26px}
+.wall q{display:block;font-size:20px;line-height:1.45;font-weight:600;letter-spacing:-.01em;quotes:"“" "”"}
+.wall figcaption{margin-top:14px;font-size:14px;color:var(--mut)}
+</style>
+<section class="sec"><div class="w">
+ <h2 class="h">In their words.</h2>
+ <p class="lead">Five of the 64 Google reviews.</p>
+ <div class="wall">
+  <figure><q>A very honest and integral roofing company!! Price was reasonable with no high pressure sales tactics.</q><figcaption>Sherri H. · Google review</figcaption></figure>
+  <figure><q>They were so fast on install day I expected two days but one is all they needed.</q><figcaption>Craig C. · Google review</figcaption></figure>
+  <figure><q>Their work was spectacular, the crew was respectful, and the cleanup was great.</q><figcaption>Larry B. · Google review · repair that became a new roof</figcaption></figure>
+  <figure><q>VanDrunen Roofing did a great job replacing my roof. Very professional from start to finish.</q><figcaption>Helen B. · Google review</figcaption></figure>
+  <figure><q>Had a new roof, gutters, soffit and facia installed. Looks great and priced great.</q><figcaption>Jim · Google review</figcaption></figure>
+ </div>
+ <p style="margin:8px 0 0;font-size:14px;color:var(--mut)">On the live site, your newest Google reviews show here automatically.</p>
+</div></section>
+
+<style>
+.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.svc div{border-top:2px solid var(--ink);padding-top:18px}
+.svc b{display:block;font-size:21px;font-weight:800;letter-spacing:-.02em;margin-bottom:6px}.svc span{color:var(--mut);font-size:16px}
+@media(max-width:860px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.svc{grid-template-columns:1fr}}
+</style>
+<section class="sec" style="padding-top:0"><div class="w">
+ <h2 class="h">What they do.</h2>
+ <p class="lead">When a repair isn't enough, customers say they'll tell you straight.</p>
+ <div class="svc">
+  <div><b>New roofs</b><span>Tear-off and install, with the cleanup done right.</span></div>
+  <div><b>Roof repairs</b><span>An honest call on repair versus replace.</span></div>
+  <div><b>Gutters</b><span>New gutters, put on with the roof or on their own.</span></div>
+  <div><b>Soffit &amp; fascia</b><span>The trim along the roof edge, done alongside the roof.</span></div>
+ </div>
+</div></section>
+
+<style>
+.est{background:var(--soft)}
+.eg{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,64px);align-items:start}
+.eg ol{padding-left:22px;margin:22px 0 0;color:var(--ink)}.eg li{margin-bottom:10px}
+@media(max-width:860px){.eg{grid-template-columns:1fr}}
+</style>
+<section class="sec est" id="estimate"><div class="w eg">
+ <div>
+  <h2 class="h">Send photos.<br>Get a price.</h2>
+  <p class="lead" style="margin-bottom:0">Most roofs can be priced, or at least narrowed down, from a few phone photos.</p>
+  <ol><li>Get the whole roof from the street.</li><li>Add close-ups of missing shingles or the leak spot.</li><li>Van Drunen gets back to you with next steps.</li></ol>
+ </div>
+ <div>
+<form class="qf" id="qf" novalidate>
+ <label class="drop" id="drop" for="file" style="margin-top:0">
+  <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h3l2-3h6l2 3h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg>
+  <b>Add photos of your roof</b><small>Tap to take or choose photos, up to 6</small>
+ </label>
+ <input id="file" type="file" accept="image/*" multiple hidden>
+ <div class="thumbs" id="thumbs"></div>
+ <label>What do you need?<select id="job"><option>Roof repair / leak</option><option>New roof</option><option>Gutters</option><option>Soffit &amp; fascia</option><option>Something else</option></select></label>
+ <div class="two">
+  <label>Your name<input id="nm" autocomplete="name" placeholder="e.g. Sarah"></label>
+  <label>Phone<input id="ph" type="tel" autocomplete="tel" placeholder="(219) ..."></label>
+ </div>
+ <label>ZIP code<input id="pc" autocomplete="postal-code" inputmode="numeric" placeholder="e.g. 46321"></label>
+ <label>Anything else? (optional)<textarea id="msg" placeholder="e.g. Shingles blew off over the garage"></textarea></label>
+ <div class="err" id="err" role="alert"></div>
+ <button class="send" type="submit">Send photos for a free estimate</button>
+</form>
+<div class="done qf" id="done">
+ <b style="font-size:20px">Sent. Here's what Van Drunen Roofing would get:</b>
+ <p style="color:var(--mut);margin:6px 0 0;font-size:14px">This is a demo, so nothing was actually sent. On the live site it arrives on your phone right away, photos included.</p>
+ <div class="phone"><div class="top"><div class="av">✓</div><div><b>New estimate request</b><br><small style="color:#8696a0">from your website</small></div></div><div class="bub" id="bub"></div></div>
+ <button class="again" id="again" type="button">Try it again</button>
+</div></div>
+</div></section>
+
+<style>
+.info{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.info div{border-top:2px solid var(--ink);padding-top:18px}
+.info b{display:block;font-size:20px;font-weight:800;margin-bottom:10px}
+.hrs{display:flex;justify-content:space-between;gap:10px;font-size:16px;padding:3px 0}.hrs span:last-child{white-space:nowrap}
+footer{border-top:1px solid var(--line);color:var(--mut);padding:28px 0 36px;font-size:14px}
+@media(max-width:860px){.info{grid-template-columns:1fr}}
+</style>
+<section class="sec"><div class="w info">
+ <div><b>Hours</b><div class="hrs"><span>Mon – Fri</span><span>8am – 5pm</span></div><div class="hrs"><span>Saturday</span><span>8am – 12pm</span></div><div class="hrs"><span>Sunday</span><span>Closed</span></div></div>
+ <div><b>Office</b>8709 Northcote Ave<br>Munster, IN 46321</div>
+ <div><b>Contact</b><a href="tel:+12198361788">(219) 836-1788</a><br><span style="color:var(--mut)">wgp43@comcast.net</span></div>
+</div></section>
+</main>
+<footer><div class="w">Van Drunen Roofing · Munster, IN · Demo website by Valtrim Fetahu</div></footer>
+<script>
+{
+ const files=[],MAX=6,$=id=>document.getElementById(id);
+ const input=$('file'),thumbs=$('thumbs'),drop=$('drop');
+ const render=()=>{thumbs.innerHTML='';files.forEach((f,i)=>{const d=document.createElement('div'),im=document.createElement('img'),b=document.createElement('button');im.src=f;im.alt='Roof photo '+(i+1);b.type='button';b.textContent='×';b.setAttribute('aria-label','Remove photo');b.onclick=()=>{URL.revokeObjectURL(f);files.splice(i,1);render()};d.append(im,b);thumbs.append(d)})};
+ const add=l=>{for(const f of l){if(files.length<MAX&&f.type.startsWith('image/'))files.push(URL.createObjectURL(f))}render()};
+ input.onchange=()=>{add(input.files);input.value=''};
+ ['dragenter','dragover'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.add('over')}));
+ ['dragleave','drop'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.remove('over')}));
+ drop.addEventListener('drop',e=>add(e.dataTransfer.files));
+ $('qf').onsubmit=e=>{e.preventDefault();const nm=$('nm').value.trim(),ph=$('ph').value.trim(),pc=$('pc').value.trim();
+  if(!nm||!ph||!pc){$('err').textContent='Please add your name, phone and ZIP code so we can get back to you.';return}
+  $('err').textContent='';const bub=$('bub');bub.innerHTML='';
+  if(files.length){const p=document.createElement('div');p.className='pics';files.slice(0,3).forEach(f=>{const i=document.createElement('img');i.src=f;i.alt='';p.append(i)});bub.append(p)}
+  const note=$('msg').value.trim();
+  bub.append(document.createTextNode('Job: '+$('job').value+'\nName: '+nm+'\nPhone: '+ph+'\nZIP: '+pc+(note?'\nNote: '+note:'')+'\nPhotos: '+(files.length||'none')));
+  $('qf').style.display='none';$('done').style.display='block';$('done').scrollIntoView({behavior:'smooth',block:'center'})};
+ $('again').onclick=()=>{$('done').style.display='none';$('qf').style.display='block'};
+}
+</script>
+</body></html>
