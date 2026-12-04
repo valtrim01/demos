@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en-US"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tim's Tree Service · Churchville, NY</title><meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Tree removal and cleanup from Churchville, New York. 4.8 stars on Google.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* DIRECTION: quiet and outdoorsy, like a well-kept yard after the job. Lots of white space, one moss green, bark brown details.
+   Instrument Serif for headings (with italic for the human words), Manrope body. 8px scale, radius 999 for pills / 16 for cards. */
+:root{color-scheme:light;--bg:#fbfaf6;--ink:#1f2a1f;--mut:#5b665b;--line:#e2e4da;--card:#fff;--soft:#eef3ea;--acc:#355e3b;--onacc:#fff;--bark:#7a5a3c}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.65 Manrope,system-ui,sans-serif;color:var(--ink);background:var(--bg);overflow-x:clip}
+h1,h2,h3{font-family:'Instrument Serif',Georgia,serif;font-weight:400;line-height:1.02;margin:0;text-wrap:balance;letter-spacing:-.01em}
+h1 em,h2 em{color:var(--acc)}
+a{color:inherit}.w{max-width:1120px;margin:0 auto;padding:0 max(5vw,16px)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+a.tel{flex-shrink:0}
+.qf{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(18px,3vw,28px)}
+.drop{display:block;border:2px dashed var(--acc);border-radius:14px;padding:24px;text-align:center;cursor:pointer;background:var(--soft)}
+.drop.over{filter:brightness(.96)}
+.drop svg{width:40px;height:40px;stroke:var(--acc);fill:none;stroke-width:1.7}
+.drop b{display:block;margin-top:6px}.drop small{color:var(--mut)}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(70px,1fr));gap:8px;margin-top:10px}
+.thumbs div{position:relative;aspect-ratio:1;border-radius:10px;overflow:hidden;background:#ccc}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.thumbs button{position:absolute;top:4px;right:4px;width:24px;height:24px;border-radius:50%;border:0;background:rgba(0,0,0,.65);color:#fff;cursor:pointer}
+.qf label{display:block;font-size:14px;font-weight:600;margin-top:14px}
+.qf input,.qf select,.qf textarea{width:100%;margin-top:6px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font:16px inherit;font-family:inherit;background:var(--bg);color:var(--ink)}
+.qf textarea{min-height:84px;resize:vertical}
+.qf input:focus,.qf select:focus,.qf textarea:focus{outline:2px solid var(--acc);outline-offset:1px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.two label{margin-top:14px}
+.err{color:#c0262d;font-size:14px;min-height:1.2em;margin-top:10px}
+.send{width:100%;margin-top:14px;min-height:50px;border:0;border-radius:12px;background:var(--acc);color:var(--onacc);font:700 16px inherit;font-family:inherit;cursor:pointer}
+.done{display:none}
+.phone{margin:16px auto 0;max-width:320px;background:#0b141a;border-radius:22px;padding:14px;color:#e9edef;font-size:14px}
+.phone .top{display:flex;gap:10px;align-items:center;padding-bottom:10px;border-bottom:1px solid #22303a;margin-bottom:12px}
+.phone .av{width:30px;height:30px;border-radius:50%;background:var(--acc);color:var(--onacc);display:grid;place-items:center;font-weight:700}
+.bub{background:#005c4b;border-radius:10px 10px 2px 10px;padding:10px 12px;white-space:pre-wrap;line-height:1.45}
+.bub .pics{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-bottom:8px}
+.bub .pics img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px}
+.again{margin-top:14px;min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 15px inherit;font-family:inherit;cursor:pointer}
+@media(max-width:520px){.two{grid-template-columns:1fr}}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:999px;background:var(--acc);color:var(--onacc);font-weight:700;text-decoration:none;transition:background .15s}
+.btn:hover{background:#29492e}.btn.q{background:var(--soft);color:var(--acc)}.btn.q:hover{background:#e1eadb}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:76px}
+.nm{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 18px Manrope,sans-serif}
+.nm svg{width:30px;height:30px}
+.nav a.tel{font-weight:700;text-decoration:none;white-space:nowrap;color:var(--acc)}
+.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(28px,6vw,80px);align-items:end;padding-top:clamp(40px,8vw,112px);padding-bottom:clamp(48px,7vw,96px)}
+.hero h1{font-size:clamp(48px,7.4vw,96px)}
+.hero p{color:var(--mut);font-size:clamp(18px,1.6vw,20px);max-width:30em;margin:24px 0 30px}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.score{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px}
+.score .big{font:400 72px/1 'Instrument Serif',serif}
+.score .st{color:#c58a1a;letter-spacing:3px;font-size:18px}
+.score p{margin:10px 0 0;color:var(--mut);font-size:15px}
+.score hr{border:0;border-top:1px solid var(--line);margin:18px 0}
+.score q{font:italic 400 24px/1.2 'Instrument Serif',serif;quotes:"“" "”"}
+@media(max-width:860px){.hero{grid-template-columns:1fr;align-items:start}}
+.sec{padding:clamp(56px,8vw,112px) 0}
+.sec h2{font-size:clamp(38px,5vw,62px)}
+.lead{color:var(--mut);max-width:34em;margin:14px 0 0;font-size:18px}
+.wall{columns:3 260px;column-gap:16px;margin-top:40px}
+.wall figure{break-inside:avoid;margin:0 0 16px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.wall blockquote{margin:0;font:400 24px/1.25 'Instrument Serif',serif}
+.wall figcaption{color:var(--mut);font-size:14px;margin-top:14px}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:36px}
+.duo div{background:var(--soft);border-radius:16px;padding:clamp(24px,3vw,36px)}
+.duo h3{font-size:34px;margin-bottom:8px}.duo p{margin:0;color:var(--mut)}
+@media(max-width:760px){.duo{grid-template-columns:1fr}}
+.est{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.eg{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:start}
+.eg ol{margin:26px 0 0;padding-left:20px}.eg li{margin-bottom:10px}
+@media(max-width:860px){.eg{grid-template-columns:1fr}}
+.info{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:36px}
+.info b{display:block;font:400 26px 'Instrument Serif',serif;margin-bottom:8px;color:var(--bark)}
+.hrs{display:flex;justify-content:space-between;gap:10px;max-width:240px}
+@media(max-width:760px){.info{grid-template-columns:1fr}}
+footer{border-top:1px solid var(--line);padding:36px 0 44px;color:var(--mut);font-size:15px}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+</style></head><body>
+<div class="demo-banner" style="background:#000;color:#eee;font:13px/1.45 system-ui,sans-serif;text-align:center;padding:8px 16px"><b style="color:#fff">Demo</b> made for Tim's Tree Service by Valtrim Fetahu, to show what your website could look like. Not your official site.</div>
+<header class="w nav"><a class="nm" href="#top"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M15 3c5 4 8 8 8 12a8 8 0 0 1-16 0c0-4 3-8 8-12z" fill="#355e3b"/><rect x="14" y="17" width="2.4" height="11" rx="1" fill="#7a5a3c"/></svg>Tim's Tree Service</a><a class="tel" href="tel:+15856153875">(585) 615-3875</a></header>
+<main>
+<section class="w hero" id="top">
+ <div>
+  <h1>The tree comes down. <em>The yard gets cleaned up.</em></h1>
+  <p>Professional tree removal from Churchville, by a crew one Google reviewer called "trustworthy." Send a photo of the tree and get a price back.</p>
+  <div class="acts"><a class="btn" href="#estimate">Send a photo of the tree</a><a class="btn q" href="tel:+15856153875">Call (585) 615-3875</a></div>
+ </div>
+ <aside class="score" aria-label="Google rating">
+  <div class="big">4.8</div><div class="st" aria-hidden="true">★★★★★</div>
+  <p>Google rating from 24 reviews</p>
+  <hr><q>Tim cleaned up real well and we are very pleased.</q>
+ </aside>
+</section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+ <h2>What neighbors say about <em>Tim</em></h2>
+ <div class="wall">
+  <figure><blockquote>"Tim is such a nice guy and I'm so glad to have had them do the work."</blockquote><figcaption>Google review</figcaption></figure>
+  <figure><blockquote>"Highly recommend and trustworthy."</blockquote><figcaption>Google review</figcaption></figure>
+  <figure><blockquote>"Tim and his crew have a great reputation but I'm now a witness to their amazing work."</blockquote><figcaption>Google review</figcaption></figure>
+ </div>
+ <p class="lead" style="font-size:15px">On the live site, your newest Google reviews show here automatically.</p>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+ <h2>What the job looks like</h2>
+ <div class="duo">
+  <div><h3>Tree removal</h3><p>Professional tree removal by Tim and his crew.</p></div>
+  <div><h3>Cleanup</h3><p>The yard left clean when the crew is done. As one customer put it: "Tim cleaned up real well."</p></div>
+ </div>
+</div></section>
+
+<section class="sec est" id="estimate"><div class="w eg">
+ <div>
+  <h2>Price a tree from a photo</h2>
+  <p class="lead">One good photo shows the height, what's underneath and how to get to it.</p>
+  <ol><li>Stand back far enough to get the whole tree in.</li><li>Add a photo of what's close to it: house, wires, fence.</li><li>Tim gets back to you with a price.</li></ol>
+  <p style="margin-top:20px">Tree on the house? Call <a href="tel:+15856153875"><b>(585) 615-3875</b></a></p>
+ </div>
+ <div><form class="qf" id="qf" novalidate>
+ <label class="drop" id="drop" for="file" style="margin-top:0">
+  <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h3l2-3h6l2 3h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg>
+  <b>Add photos of the tree</b><small>Tap to take or choose photos, up to 6</small>
+ </label>
+ <input id="file" type="file" accept="image/*" multiple hidden>
+ <div class="thumbs" id="thumbs"></div>
+ <label>What do you need?<select id="job"><option>Tree removal</option><option>Cleanup</option><option>Something else</option></select></label>
+ <div class="two">
+  <label>Your name<input id="nm" autocomplete="name" placeholder="e.g. Sarah"></label>
+  <label>Phone<input id="ph" type="tel" autocomplete="tel" placeholder="(585) ..."></label>
+ </div>
+ <label>ZIP code<input id="pc" autocomplete="postal-code" inputmode="numeric" placeholder="e.g. 14428"></label>
+ <label>Anything else? (optional)<textarea id="msg" placeholder="e.g. Big maple leaning toward the garage"></textarea></label>
+ <div class="err" id="err"></div>
+ <button class="send" type="submit">Send photos for a free estimate</button>
+</form>
+<div class="done qf" id="done">
+ <b style="font-size:20px">Sent. Here's what Tim would get:</b>
+ <p style="color:var(--mut);margin:6px 0 0;font-size:14px">This is a demo, so nothing was actually sent. On the live site it arrives on Tim's phone right away, photos included.</p>
+ <div class="phone"><div class="top"><div class="av">✓</div><div><b>New estimate request</b><br><small style="color:#8696a0">from your website</small></div></div><div class="bub" id="bub"></div></div>
+ <button class="again" id="again" type="button">Try it again</button>
+</div>
+</div>
+</div></section>
+
+<section class="sec"><div class="w">
+ <h2>Based in Churchville</h2>
+ <div class="info">
+  <div><b>Where</b>Churchville, NY 14428<br>Registered tree service with the Town of Greece</div>
+  <div><b>Hours</b><div class="hrs"><span>Mon – Fri</span><span>9am – 6pm</span></div><div class="hrs"><span>Sat – Sun</span><span>Closed</span></div></div>
+  <div><b>Call</b><a href="tel:+15856153875">(585) 615-3875</a></div>
+ </div>
+</div></section>
+</main>
+<footer><div class="w"><span>Tim's Tree Service · Churchville, NY</span><span>Demo website by Valtrim Fetahu</span></div></footer>
+<script>
+{
+ const files=[],MAX=6,$=id=>document.getElementById(id);
+ const input=$('file'),thumbs=$('thumbs'),drop=$('drop');
+ const render=()=>{thumbs.innerHTML='';files.forEach((f,i)=>{const d=document.createElement('div'),im=document.createElement('img'),b=document.createElement('button');im.src=f;im.alt='Photo '+(i+1);b.type='button';b.textContent='×';b.setAttribute('aria-label','Remove photo');b.onclick=()=>{URL.revokeObjectURL(f);files.splice(i,1);render()};d.append(im,b);thumbs.append(d)})};
+ const add=l=>{for(const f of l){if(files.length<MAX&&f.type.startsWith('image/'))files.push(URL.createObjectURL(f))}render()};
+ input.onchange=()=>{add(input.files);input.value=''};
+ ['dragenter','dragover'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.add('over')}));
+ ['dragleave','drop'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.remove('over')}));
+ drop.addEventListener('drop',e=>add(e.dataTransfer.files));
+ $('qf').onsubmit=e=>{e.preventDefault();const nm=$('nm').value.trim(),ph=$('ph').value.trim(),pc=$('pc').value.trim();
+  if(!nm||!ph||!pc){$('err').textContent='Please add your name, phone and ZIP code so we can get back to you.';return}
+  $('err').textContent='';const bub=$('bub');bub.innerHTML='';
+  if(files.length){const p=document.createElement('div');p.className='pics';files.slice(0,3).forEach(f=>{const i=document.createElement('img');i.src=f;i.alt='';p.append(i)});bub.append(p)}
+  const note=$('msg').value.trim();
+  bub.append(document.createTextNode('Job: '+$('job').value+'\nName: '+nm+'\nPhone: '+ph+'\nZIP: '+pc+(note?'\nNote: '+note:'')+'\nPhotos: '+(files.length||'none')));
+  $('qf').style.display='none';$('done').style.display='block';$('done').scrollIntoView({behavior:'smooth',block:'center'})};
+ $('again').onclick=()=>{$('done').style.display='none';$('qf').style.display='block'};
+}
+</script>
+
+</body></html>
