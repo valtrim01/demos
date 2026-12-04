@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en-US"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Armando's Elite Concrete · Paso Robles, CA</title><meta name="robots" content="noindex,nofollow"><meta name="description" content="Licensed concrete contractor in Paso Robles, California.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet"><style>
+/* DESIGN: VOICE plain, exact, trade-proud. IDEA the contractor license as a spec sheet: the real, checkable proof.
+   COLOR --bg concrete #efede9 page | --ink charcoal #1f1f1d text | --mut #5f5d58 secondary | --line #d6d2cb borders
+   --acc #b4531c (Central Coast clay) buttons/links only | --dk #23221f footer/hero band.  TYPE Archivo 800 headings / Public Sans body.
+   SPACE 8px scale, sections 88px desktop / 56px mobile, 1120px width. SHAPE radius 4px (hard-edged like formwork), no shadows. */
+:root{color-scheme:light;--bg:#efede9;--ink:#1f1f1d;--mut:#5f5d58;--line:#d6d2cb;--card:#fbfaf8;--soft:#f6ece4;--acc:#b4531c;--onacc:#fff;--dk:#23221f;--fr:4px}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;overflow-x:clip}
+a{color:inherit}img,svg{max-width:100%}
+.vh,.qf input.vh{position:absolute;width:1px;height:1px;padding:0;margin:0;border:0;opacity:0;overflow:hidden;clip:rect(0 0 0 0)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:#fff;color:#000;padding:8px 12px;z-index:9}.skip:focus{left:8px;top:8px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+.qf{background:var(--card);border:1px solid var(--line);border-radius:var(--fr,18px);padding:clamp(18px,3vw,28px)}
+.drop{display:block;border:2px dashed var(--acc);border-radius:14px;padding:24px;text-align:center;cursor:pointer;background:var(--soft)}
+.drop.over{filter:brightness(.96)}
+.drop:focus-within{outline:2px solid var(--acc);outline-offset:2px}
+.drop svg{width:40px;height:40px;stroke:var(--acc);fill:none;stroke-width:1.7}
+.drop b{display:block;margin-top:6px}.drop small{color:var(--mut)}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(70px,1fr));gap:8px;margin-top:10px}
+.thumbs div{position:relative;aspect-ratio:1;border-radius:10px;overflow:hidden;background:#ccc}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.thumbs button{position:absolute;top:4px;right:4px;width:24px;height:24px;border-radius:50%;border:0;background:rgba(0,0,0,.65);color:#fff;cursor:pointer}
+.qf label{display:block;font-size:14px;font-weight:600;margin-top:14px}
+.qf input,.qf select,.qf textarea{width:100%;margin-top:6px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font:16px inherit;font-family:inherit;background:var(--bg);color:var(--ink)}
+.qf textarea{min-height:84px;resize:vertical}
+.qf input:focus,.qf select:focus,.qf textarea:focus{outline:2px solid var(--acc);outline-offset:1px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.two label{margin-top:14px}
+.err{color:#c0262d;font-size:14px;min-height:1.2em;margin-top:10px}
+.send{width:100%;margin-top:14px;min-height:50px;border:0;border-radius:12px;background:var(--acc);color:var(--onacc);font:700 16px inherit;font-family:inherit;cursor:pointer}
+.send:focus-visible,.again:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.done{display:none}
+.phone{margin:16px auto 0;max-width:320px;background:#0b141a;border-radius:22px;padding:14px;color:#e9edef;font-size:14px}
+.phone .top{display:flex;gap:10px;align-items:center;padding-bottom:10px;border-bottom:1px solid #22303a;margin-bottom:12px}
+.phone .av{width:30px;height:30px;border-radius:50%;background:var(--acc);color:var(--onacc);display:grid;place-items:center;font-weight:700}
+.bub{background:#005c4b;border-radius:10px 10px 2px 10px;padding:10px 12px;white-space:pre-wrap;line-height:1.45}
+.bub .pics{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-bottom:8px}
+.bub .pics img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px}
+.again{margin-top:14px;min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 15px inherit;font-family:inherit;cursor:pointer}
+@media(max-width:520px){.two{grid-template-columns:1fr}}
+
+body{font:16px/1.6 'Public Sans',system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+h1,h2,h3{font-family:Archivo,sans-serif;letter-spacing:-.02em;line-height:1.02;margin:0;text-wrap:balance}
+.w{max-width:1120px;margin:0 auto;padding:0 max(5vw,16px)}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:72px;border-bottom:1px solid var(--line)}
+.lg{font:800 17px Archivo,sans-serif;text-decoration:none;text-transform:uppercase;letter-spacing:.04em}.lg small{display:block;font:500 12px 'Public Sans';letter-spacing:.08em;color:var(--mut)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:4px;background:var(--acc);color:#fff;font-weight:700;text-decoration:none;white-space:nowrap}
+.btn.q{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,64px);align-items:end;padding:clamp(40px,7vw,96px) 0 clamp(40px,6vw,72px)}
+.kick{font-weight:600;color:var(--acc);text-transform:uppercase;letter-spacing:.12em;font-size:13px;margin:0 0 18px}
+.hero h1{font-size:clamp(40px,6.4vw,80px);font-weight:800}
+.hero p.l{font-size:clamp(17px,1.6vw,20px);color:var(--mut);max-width:32em;margin:22px 0 28px}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.spec{background:var(--card);border:1px solid var(--line);border-radius:4px}
+.spec h2{font-size:13px;text-transform:uppercase;letter-spacing:.14em;padding:14px 18px;border-bottom:1px solid var(--line);font-family:'Public Sans';font-weight:600;color:var(--mut)}
+.spec dl{margin:0;display:grid;grid-template-columns:auto 1fr}
+.spec dt,.spec dd{margin:0;padding:12px 18px;border-bottom:1px solid var(--line)}
+.spec dt{color:var(--mut);font-size:14px}.spec dd{font:700 16px Archivo,sans-serif;text-align:right}
+.spec dl>*:nth-last-child(-n+2){border-bottom:0}
+.spec p{margin:0;padding:12px 18px;font-size:13px;color:var(--mut);border-top:1px solid var(--line)}
+.slab{display:block;width:100%;height:auto;margin-top:8px}
+.sec{padding:clamp(56px,8vw,96px) 0}.sec h2{font-size:clamp(30px,4vw,48px);margin-bottom:14px}
+.lead{color:var(--mut);max-width:36em;margin:0 0 36px;font-size:18px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--ink)}
+.steps div{padding:22px 20px 8px 0}.steps b{font:800 44px Archivo,sans-serif;color:var(--acc);display:block;line-height:1}
+.steps h3{font-size:21px;margin:14px 0 8px}.steps p{margin:0;color:var(--mut)}
+.q2{background:var(--dk);color:#eeebe6}.q2 .lead{color:#b9b4ab}
+.est{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,64px);align-items:start}
+.est .qf{color:var(--ink)}
+.facts{list-style:none;padding:0;margin:0;border-top:1px solid #3c3a36}.facts li{padding:14px 0;border-bottom:1px solid #3c3a36;display:flex;justify-content:space-between;gap:16px}.facts span{color:#b9b4ab}
+.ft{padding:36px 0;font-size:14px;color:var(--mut);border-top:1px solid var(--line)}
+@media(max-width:860px){.hero,.est{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}.nav .btn{padding:0 14px}}
+</style></head><body>
+<div style="background:#111;color:#eee;font:13px/1.4 system-ui,sans-serif;text-align:center;padding:8px 16px"><b style="color:#fde68a">Demo</b> made for Armando's Elite Concrete Construction by Valtrim Fetahu, to show what your website could look like. Not your official site.</div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="w nav"><a class="lg" href="#top">Armando's Elite Concrete<small>Paso Robles, California</small></a><a class="btn" href="tel:+18056106804">(805) 610-6804</a></header>
+<main id="main">
+<div class="w"><section class="hero" id="top">
+ <div>
+  <p class="kick">Licensed concrete contractor · Paso Robles</p>
+  <h1>Ten years of licensed concrete work in Paso Robles.</h1>
+  <p class="l">Armando Villalobos has held a California C-8 concrete license since 2016. Send a few photos of the job and get a free estimate, no driving around town first.</p>
+  <div class="acts"><a class="btn" href="#estimate">Send photos for an estimate</a><a class="btn q" href="tel:+18056106804">Call Armando</a></div>
+ </div>
+ <aside class="spec" aria-label="License details">
+  <h2>On file with the state</h2>
+  <dl>
+   <dt>CSLB license</dt><dd>#1019741</dd>
+   <dt>Classification</dt><dd>C-8 Concrete</dd>
+   <dt>First issued</dt><dd>Oct 2016</dd>
+   <dt>Status</dt><dd>Active to Aug 2027</dd>
+   <dt>BBB rating</dt><dd>A+</dd>
+  </dl>
+  <p>Anyone can check a license number at cslb.ca.gov.</p>
+ </aside>
+</section></div>
+<svg class="slab" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true"><rect width="1200" height="90" fill="#cfcac2"/><g stroke="#b7b0a6" stroke-width="2"><path d="M0 30H1200M0 60H1200"/><path d="M300 0V90M600 0V90M900 0V90"/></g><rect width="1200" height="8" fill="#b4531c"/></svg>
+
+<section class="sec"><div class="w">
+ <h2>What a C-8 contractor is licensed to do</h2>
+ <p class="lead">The state's C-8 classification covers the whole job, from the forms to the finish. That's the work Armando's crew is licensed for.</p>
+ <div class="steps">
+  <div><b>01</b><h3>Form</h3><p>Build the forms that give the concrete its shape.</p></div>
+  <div><b>02</b><h3>Pour &amp; place</h3><p>Place the concrete, including mass and pavement work.</p></div>
+  <div><b>03</b><h3>Screed</h3><p>Set screeds so flatwork and pavement come out level.</p></div>
+  <div><b>04</b><h3>Finish</h3><p>Finish and install flatwork and other concrete work.</p></div>
+ </div>
+</div></section>
+
+<section class="sec q2" id="estimate"><div class="w est">
+ <div>
+  <h2>Free estimate from a photo</h2>
+  <p class="lead">Take a few pictures of the area, add your ZIP code, and Armando can look at the job before anyone drives out.</p>
+  <ul class="facts">
+   <li><span>Phone</span><a href="tel:+18056106804"><b>(805) 610-6804</b></a></li>
+   <li><span>Email</span><b>eliteconcrete195@gmail.com</b></li>
+   <li><span>Address</span><b>195 S Vine St, Paso Robles</b></li>
+  </ul>
+ </div>
+ <div>
+<form class="qf" id="qf" novalidate>
+ <label class="drop" id="drop" for="file" style="margin-top:0">
+  <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h3l2-3h6l2 3h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg>
+  <b>Add photos of the area</b><small>Tap to take or choose photos, up to 6</small>
+ </label>
+ <input id="file" type="file" accept="image/*" multiple class="vh">
+ <div class="thumbs" id="thumbs"></div>
+ <label>What do you need?<select id="job"><option>Driveway or flatwork</option><option>Patio or walkway</option><option>Slab</option><option>Something else</option></select></label>
+ <div class="two">
+  <label>Your name<input id="nm" autocomplete="name" placeholder="e.g. Sarah"></label>
+  <label>Phone<input id="ph" type="tel" autocomplete="tel" placeholder="(805) ..."></label>
+ </div>
+ <label>ZIP code<input id="pc" autocomplete="postal-code" inputmode="numeric" placeholder="e.g. 93446"></label>
+ <label>Anything else? (optional)<textarea id="msg" placeholder="e.g. Old driveway is cracked, about 20 x 40 ft"></textarea></label>
+ <div class="err" id="err" role="alert"></div>
+ <button class="send" type="submit">Send photos for a free estimate</button>
+</form>
+<div class="done qf" id="done" tabindex="-1">
+ <b style="font-size:20px">Sent. Here's what Armando would get:</b>
+ <p style="color:var(--mut);margin:6px 0 0;font-size:14px">This is a demo, so nothing was actually sent. On the live site it arrives on Armando's phone right away, photos included.</p>
+ <div class="phone"><div class="top"><div class="av">✓</div><div><b>New estimate request</b><br><small style="color:#8696a0">from your website</small></div></div><div class="bub" id="bub"></div></div>
+ <button class="again" id="again" type="button">Try it again</button>
+</div>
+ </div>
+</div></section>
+</main>
+<footer class="ft"><div class="w">Armando's Elite Concrete Construction · Paso Robles, CA · CSLB #1019741 · Demo website by Valtrim Fetahu</div></footer>
+<script>
+{
+ const files=[],MAX=6,$=id=>document.getElementById(id);
+ const input=$('file'),thumbs=$('thumbs'),drop=$('drop');
+ const render=()=>{thumbs.innerHTML='';files.forEach((f,i)=>{const d=document.createElement('div'),im=document.createElement('img'),b=document.createElement('button');im.src=f;im.alt='Photo '+(i+1);b.type='button';b.textContent='×';b.setAttribute('aria-label','Remove photo');b.onclick=()=>{URL.revokeObjectURL(f);files.splice(i,1);render()};d.append(im,b);thumbs.append(d)})};
+ const add=l=>{for(const f of l){if(files.length<MAX&&f.type.startsWith('image/'))files.push(URL.createObjectURL(f))}render()};
+ input.onchange=()=>{add(input.files);input.value=''};
+ ['dragenter','dragover'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.add('over')}));
+ ['dragleave','drop'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.remove('over')}));
+ drop.addEventListener('drop',e=>add(e.dataTransfer.files));
+ $('qf').onsubmit=e=>{e.preventDefault();const nm=$('nm').value.trim(),ph=$('ph').value.trim(),pc=$('pc').value.trim();
+  if(!nm||!ph||!pc){$('err').textContent='Please add your name, phone and ZIP code so we can get back to you.';return}
+  $('err').textContent='';const bub=$('bub');bub.innerHTML='';
+  if(files.length){const p=document.createElement('div');p.className='pics';files.slice(0,3).forEach(f=>{const i=document.createElement('img');i.src=f;i.alt='';p.append(i)});bub.append(p)}
+  const note=$('msg').value.trim();
+  bub.append(document.createTextNode('Job: '+$('job').value+'\nName: '+nm+'\nPhone: '+ph+'\nZIP: '+pc+(note?'\nNote: '+note:'')+'\nPhotos: '+(files.length||'none')));
+  $('qf').style.display='none';$('done').style.display='block';$('done').focus({preventScroll:true});$('done').scrollIntoView({behavior:'smooth',block:'center'})};
+ $('again').onclick=()=>{$('done').style.display='none';$('qf').style.display='block';$('nm').focus()};
+}
+</script>
+</body></html>

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en-US"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gray Mountain Roofing · Silt, CO</title><meta name="robots" content="noindex,nofollow"><meta name="description" content="Residential and commercial roofing based in Silt, Colorado.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet"><style>
+/* DESIGN: VOICE short and confident, mountain-town. IDEA the name made literal: a gray peak over Silt, snow on the ridgeline = a roof doing its job.
+   COLOR --bg #f3f5f6 cold white | --ink #15191c | --mut #5b646b | --line #d9dee2 | --acc #e0662b ember orange: buttons only (warmth against granite)
+   --dk #1c2328 granite hero/footer.  TYPE Sora 800 headings / Manrope body.
+   SPACE 8px scale, 100px sections, 1180px width. SHAPE radius 14px cards, 10px buttons, no shadows; depth from layered mountain planes. */
+:root{color-scheme:light;--bg:#f3f5f6;--ink:#15191c;--mut:#5b646b;--line:#d9dee2;--card:#fff;--soft:#fdf0e9;--acc:#c9531c;--onacc:#fff;--dk:#1c2328;--fr:14px}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;overflow-x:clip}
+a{color:inherit}img,svg{max-width:100%}
+.vh,.qf input.vh{position:absolute;width:1px;height:1px;padding:0;margin:0;border:0;opacity:0;overflow:hidden;clip:rect(0 0 0 0)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:#fff;color:#000;padding:8px 12px;z-index:9}.skip:focus{left:8px;top:8px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+.qf{background:var(--card);border:1px solid var(--line);border-radius:var(--fr,18px);padding:clamp(18px,3vw,28px)}
+.drop{display:block;border:2px dashed var(--acc);border-radius:14px;padding:24px;text-align:center;cursor:pointer;background:var(--soft)}
+.drop.over{filter:brightness(.96)}
+.drop:focus-within{outline:2px solid var(--acc);outline-offset:2px}
+.drop svg{width:40px;height:40px;stroke:var(--acc);fill:none;stroke-width:1.7}
+.drop b{display:block;margin-top:6px}.drop small{color:var(--mut)}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(70px,1fr));gap:8px;margin-top:10px}
+.thumbs div{position:relative;aspect-ratio:1;border-radius:10px;overflow:hidden;background:#ccc}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.thumbs button{position:absolute;top:4px;right:4px;width:24px;height:24px;border-radius:50%;border:0;background:rgba(0,0,0,.65);color:#fff;cursor:pointer}
+.qf label{display:block;font-size:14px;font-weight:600;margin-top:14px}
+.qf input,.qf select,.qf textarea{width:100%;margin-top:6px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font:16px inherit;font-family:inherit;background:var(--bg);color:var(--ink)}
+.qf textarea{min-height:84px;resize:vertical}
+.qf input:focus,.qf select:focus,.qf textarea:focus{outline:2px solid var(--acc);outline-offset:1px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.two label{margin-top:14px}
+.err{color:#c0262d;font-size:14px;min-height:1.2em;margin-top:10px}
+.send{width:100%;margin-top:14px;min-height:50px;border:0;border-radius:12px;background:var(--acc);color:var(--onacc);font:700 16px inherit;font-family:inherit;cursor:pointer}
+.send:focus-visible,.again:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.done{display:none}
+.phone{margin:16px auto 0;max-width:320px;background:#0b141a;border-radius:22px;padding:14px;color:#e9edef;font-size:14px}
+.phone .top{display:flex;gap:10px;align-items:center;padding-bottom:10px;border-bottom:1px solid #22303a;margin-bottom:12px}
+.phone .av{width:30px;height:30px;border-radius:50%;background:var(--acc);color:var(--onacc);display:grid;place-items:center;font-weight:700}
+.bub{background:#005c4b;border-radius:10px 10px 2px 10px;padding:10px 12px;white-space:pre-wrap;line-height:1.45}
+.bub .pics{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-bottom:8px}
+.bub .pics img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px}
+.again{margin-top:14px;min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 15px inherit;font-family:inherit;cursor:pointer}
+@media(max-width:520px){.two{grid-template-columns:1fr}}
+
+body{font:16px/1.6 Manrope,system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+h1,h2,h3{font-family:Sora,sans-serif;line-height:1.04;margin:0;letter-spacing:-.025em;text-wrap:balance}
+.w{max-width:1180px;margin:0 auto;padding:0 max(5vw,16px)}
+.hd{background:var(--dk);color:#f1f4f6;position:relative;overflow:hidden}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:72px;position:relative;z-index:2}
+.lg{display:flex;align-items:center;gap:10px;font:800 18px Sora,sans-serif;text-decoration:none}.lg svg{width:30px;height:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:10px;background:var(--acc);color:#fff;font-weight:700;text-decoration:none;white-space:nowrap}
+.btn.g{background:rgba(255,255,255,.1);color:#fff}
+.hero{position:relative;z-index:2;padding:clamp(48px,8vw,110px) 0 clamp(150px,22vw,260px);max-width:760px}
+.hero h1{font-size:clamp(40px,6.6vw,84px);font-weight:800}
+.hero p{color:#b8c2c9;font-size:19px;margin:22px 0 30px;max-width:30em}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.mtn{position:absolute;left:0;right:0;bottom:0;width:100%;height:auto;z-index:1}
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--card);border:1px solid var(--line);border-radius:14px;margin-top:-56px;position:relative;z-index:3}
+.strip div{padding:22px;border-left:1px solid var(--line)}.strip div:first-child{border-left:0}
+.strip b{display:block;font:800 26px Sora,sans-serif}.strip span{color:var(--mut);font-size:14px}
+.sec{padding:clamp(56px,8vw,100px) 0}.sec h2{font-size:clamp(30px,4vw,48px);margin-bottom:12px}
+.lead{color:var(--mut);max-width:36em;margin:0 0 34px;font-size:18px}
+.svc{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:16px}
+.svc article{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px;display:flex;flex-direction:column;gap:8px}
+.svc article:first-child{background:var(--dk);color:#f1f4f6;border-color:var(--dk)}.svc article:first-child p{color:#b8c2c9}
+.svc h3{font-size:22px}.svc p{margin:0;color:var(--mut)}
+.svc .n{font:700 13px Manrope;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+.eg{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,60px);align-items:start}
+.ct{margin-top:24px;display:grid;gap:10px}.ct a,.ct p{margin:0;display:flex;justify-content:space-between;gap:12px;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:10px;text-decoration:none}.ct span{color:var(--mut)}
+.ft{background:var(--dk);color:#9aa6ae;padding:34px 0;font-size:14px}
+@media(max-width:900px){.svc{grid-template-columns:1fr}.eg{grid-template-columns:1fr}.strip{grid-template-columns:1fr 1fr}.strip div:nth-child(3){border-left:0}.strip div:nth-child(n+3){border-top:1px solid var(--line)}}
+@media(max-width:420px){.strip b{font-size:22px}.strip div{padding:16px}}
+</style></head><body>
+<div style="background:#111;color:#eee;font:13px/1.4 system-ui,sans-serif;text-align:center;padding:8px 16px"><b style="color:#fde68a">Demo</b> made for Gray Mountain Roofing by Valtrim Fetahu, to show what your website could look like. Not your official site.</div>
+<a class="skip" href="#main">Skip to content</a>
+<div class="hd">
+ <div class="w"><header class="nav"><a class="lg" href="#top"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M2 26 12 8l5 8 3-4 8 14z" fill="#8a969e"/><path d="M12 8l3.2 5.2-2.2-1.2-2 2-1-2z" fill="#fff"/></svg>Gray Mountain Roofing</a><a class="btn" href="tel:+19702748610">(970) 274-8610</a></header>
+ <section class="hero" id="top">
+  <h1>Rocky Gray's roofing crew, based right here in Silt.</h1>
+  <p>Residential and commercial roofs since 2019. Snap a few photos of your roof, add your ZIP, and get a free estimate without waiting on a site visit.</p>
+  <div class="acts"><a class="btn" href="#estimate">Send roof photos</a><a class="btn g" href="tel:+19702748610">Call Rocky</a></div>
+ </section></div>
+ <svg class="mtn" viewBox="0 0 1440 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <path d="M0 300V190l140-60 120 50 180-130 140 90 110-50 190 120 150-90 160 80 120-40 130 70v120z" fill="#2c353c"/>
+  <path d="M440 50l-62 45 30-8 32 20 26-30 34 14z" fill="#e9eef1"/>
+  <path d="M0 300V240l200-50 160 40 210-90 180 70 150-40 220 80 170-50 150 40v100z" fill="#3a454d"/>
+  <path d="M0 300v-30l260-30 240 20 260-40 300 40 380-20v60z" fill="#f3f5f6"/>
+ </svg>
+</div>
+<main id="main">
+<div class="w"><div class="strip" aria-label="Quick facts">
+ <div><b>2019</b><span>In business since</span></div>
+ <div><b>Silt, CO</b><span>Home base</span></div>
+ <div><b>A+</b><span>BBB rating</span></div>
+ <div><b>2026</b><span>Licensed with the Town of Silt</span></div>
+</div></div>
+
+<section class="sec"><div class="w">
+ <h2>Roofing, start to finish</h2>
+ <p class="lead">Homes and commercial buildings, from a full re-roof to the job after a hard winter.</p>
+ <div class="svc">
+  <article><span class="n">Homes</span><h3>Residential roofing</h3><p>New roofs and re-roofs for houses in and around Silt.</p></article>
+  <article><span class="n">Business</span><h3>Commercial roofing</h3><p>Roofs for shops, offices and other commercial buildings.</p></article>
+  <article><span class="n">Re-roof</span><h3>Tear-off &amp; replace</h3><p>Full tear-off and replacement when the old roof is done.</p></article>
+ </div>
+</div></section>
+
+<section class="sec" id="estimate" style="background:var(--soft)"><div class="w eg">
+ <div>
+  <h2>Free estimate from a photo</h2>
+  <p class="lead" style="margin-bottom:0">Take a few photos from the yard or the ladder. Rocky sees the roof before he drives out.</p>
+  <div class="ct">
+   <a href="tel:+19702748610"><span>Phone</span><b>(970) 274-8610</b></a>
+   <p><span>Email</span><b>graymountainroofing@gmail.com</b></p>
+   <a href="https://www.instagram.com/graymountainroofing/" rel="noopener"><span>Instagram</span><b>@graymountainroofing</b></a>
+  </div>
+ </div>
+ <div>
+<form class="qf" id="qf" novalidate>
+ <label class="drop" id="drop" for="file" style="margin-top:0">
+  <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h3l2-3h6l2 3h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg>
+  <b>Add photos of your roof</b><small>Tap to take or choose photos, up to 6</small>
+ </label>
+ <input id="file" type="file" accept="image/*" multiple class="vh">
+ <div class="thumbs" id="thumbs"></div>
+ <label>What do you need?<select id="job"><option>Re-roof / replacement</option><option>Repair</option><option>Commercial roof</option><option>Something else</option></select></label>
+ <div class="two">
+  <label>Your name<input id="nm" autocomplete="name" placeholder="e.g. Sarah"></label>
+  <label>Phone<input id="ph" type="tel" autocomplete="tel" placeholder="(970) ..."></label>
+ </div>
+ <label>ZIP code<input id="pc" autocomplete="postal-code" inputmode="numeric" placeholder="e.g. 81652"></label>
+ <label>Anything else? (optional)<textarea id="msg" placeholder="e.g. Shingles came off on the north side after the wind"></textarea></label>
+ <div class="err" id="err" role="alert"></div>
+ <button class="send" type="submit">Send photos for a free estimate</button>
+</form>
+<div class="done qf" id="done" tabindex="-1">
+ <b style="font-size:20px">Sent. Here's what Rocky would get:</b>
+ <p style="color:var(--mut);margin:6px 0 0;font-size:14px">This is a demo, so nothing was actually sent. On the live site it arrives on Rocky's phone right away, photos included.</p>
+ <div class="phone"><div class="top"><div class="av">✓</div><div><b>New estimate request</b><br><small style="color:#8696a0">from your website</small></div></div><div class="bub" id="bub"></div></div>
+ <button class="again" id="again" type="button">Try it again</button>
+</div>
+ </div>
+</div></section>
+</main>
+<footer class="ft"><div class="w">Gray Mountain Roofing, LLC · Silt, Colorado · Demo website by Valtrim Fetahu</div></footer>
+<script>
+{
+ const files=[],MAX=6,$=id=>document.getElementById(id);
+ const input=$('file'),thumbs=$('thumbs'),drop=$('drop');
+ const render=()=>{thumbs.innerHTML='';files.forEach((f,i)=>{const d=document.createElement('div'),im=document.createElement('img'),b=document.createElement('button');im.src=f;im.alt='Photo '+(i+1);b.type='button';b.textContent='×';b.setAttribute('aria-label','Remove photo');b.onclick=()=>{URL.revokeObjectURL(f);files.splice(i,1);render()};d.append(im,b);thumbs.append(d)})};
+ const add=l=>{for(const f of l){if(files.length<MAX&&f.type.startsWith('image/'))files.push(URL.createObjectURL(f))}render()};
+ input.onchange=()=>{add(input.files);input.value=''};
+ ['dragenter','dragover'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.add('over')}));
+ ['dragleave','drop'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.remove('over')}));
+ drop.addEventListener('drop',e=>add(e.dataTransfer.files));
+ $('qf').onsubmit=e=>{e.preventDefault();const nm=$('nm').value.trim(),ph=$('ph').value.trim(),pc=$('pc').value.trim();
+  if(!nm||!ph||!pc){$('err').textContent='Please add your name, phone and ZIP code so we can get back to you.';return}
+  $('err').textContent='';const bub=$('bub');bub.innerHTML='';
+  if(files.length){const p=document.createElement('div');p.className='pics';files.slice(0,3).forEach(f=>{const i=document.createElement('img');i.src=f;i.alt='';p.append(i)});bub.append(p)}
+  const note=$('msg').value.trim();
+  bub.append(document.createTextNode('Job: '+$('job').value+'\nName: '+nm+'\nPhone: '+ph+'\nZIP: '+pc+(note?'\nNote: '+note:'')+'\nPhotos: '+(files.length||'none')));
+  $('qf').style.display='none';$('done').style.display='block';$('done').focus({preventScroll:true});$('done').scrollIntoView({behavior:'smooth',block:'center'})};
+ $('again').onclick=()=>{$('done').style.display='none';$('qf').style.display='block';$('nm').focus()};
+}
+</script>
+</body></html>
