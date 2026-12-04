@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en-US"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smith Auto Body · Luthersville, GA</title><meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* DIRECTION paint-booth: graphite + clear-coat white, one candy red for actions.
+   STORY a customer line, "I cannot tell where the repair was made", and Mike's name in the reviews.
+   TYPE Barlow Condensed (headings, like shop signage) / Barlow. RADIUS 4px, squared, industrial. */
+:root{color-scheme:light;--bg:#f4f3f1;--ink:#141517;--mut:#5b5e64;--line:#dcdad6;--card:#fff;--soft:#fdf1f0;--acc:#c8231f;--onacc:#fff;--dk:#17181b;--dk2:#222428}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.6 Barlow,system-ui,sans-serif;color:var(--ink);background:var(--bg);overflow-x:clip}
+h1,h2,h3{font-family:'Barlow Condensed',Barlow,sans-serif;font-weight:700;line-height:1;margin:0;text-transform:uppercase;letter-spacing:.01em;text-wrap:balance}
+a{color:inherit}.w{max-width:1140px;margin:0 auto;padding:0 max(5vw,16px)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
+.qf{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(18px,3vw,28px)}
+.drop{display:block;border:2px dashed var(--acc);border-radius:14px;padding:24px;text-align:center;cursor:pointer;background:var(--soft)}
+.drop.over{filter:brightness(.96)}
+.drop svg{width:40px;height:40px;stroke:var(--acc);fill:none;stroke-width:1.7}
+.drop b{display:block;margin-top:6px}.drop small{color:var(--mut)}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(70px,1fr));gap:8px;margin-top:10px}
+.thumbs div{position:relative;aspect-ratio:1;border-radius:10px;overflow:hidden;background:#ccc}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.thumbs button{position:absolute;top:4px;right:4px;width:24px;height:24px;border-radius:50%;border:0;background:rgba(0,0,0,.65);color:#fff;cursor:pointer}
+.qf label{display:block;font-size:14px;font-weight:600;margin-top:14px}
+.qf input,.qf select,.qf textarea{width:100%;margin-top:6px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font:16px inherit;font-family:inherit;background:var(--bg);color:var(--ink)}
+.qf textarea{min-height:84px;resize:vertical}
+.qf input:focus,.qf select:focus,.qf textarea:focus{outline:2px solid var(--acc);outline-offset:1px}
+.drop:focus-within{outline:2px solid var(--acc);outline-offset:2px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.two label{margin-top:14px}
+.err{color:#c0262d;font-size:14px;min-height:1.2em;margin-top:10px}
+.send{width:100%;margin-top:14px;min-height:50px;border:0;border-radius:12px;background:var(--acc);color:var(--onacc);font:700 16px inherit;font-family:inherit;cursor:pointer}
+.done{display:none}
+.phone{margin:16px auto 0;max-width:320px;background:#0b141a;border-radius:22px;padding:14px;color:#e9edef;font-size:14px}
+.phone .top{display:flex;gap:10px;align-items:center;padding-bottom:10px;border-bottom:1px solid #22303a;margin-bottom:12px}
+.phone .av{width:30px;height:30px;border-radius:50%;background:var(--acc);color:var(--onacc);display:grid;place-items:center;font-weight:700}
+.bub{background:#005c4b;border-radius:10px 10px 2px 10px;padding:10px 12px;white-space:pre-wrap;line-height:1.45}
+.bub .pics{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-bottom:8px}
+.bub .pics img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px}
+.again{margin-top:14px;min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 15px inherit;font-family:inherit;cursor:pointer}
+@media(max-width:520px){.two{grid-template-columns:1fr}}
+
+.qf,.drop,.qf input,.qf select,.qf textarea,.send,.again{border-radius:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:4px;background:var(--acc);color:var(--onacc);font-weight:600;text-decoration:none;white-space:nowrap}
+.btn.ghost{background:transparent;border:1px solid #4a4d53;color:#fff}
+.btn svg{width:18px;height:18px}
+.hd{background:var(--dk);color:#fff}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:68px;border-bottom:1px solid #2c2e33}
+.lg{font:700 24px 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.04em;text-decoration:none}
+.lg span{color:var(--acc)}
+.nav .btn{min-height:42px;padding:0 16px;font-size:15px}
+.hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(28px,5vw,64px);align-items:end;padding:clamp(44px,7vw,96px) 0 clamp(44px,6vw,80px)}
+.kick{font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:#a9acb2;margin:0 0 18px}
+.hero h1{font-size:clamp(46px,6.4vw,84px)}
+.hero h1 em{font-style:normal;color:var(--acc)}
+.hero .by{color:#a9acb2;margin:16px 0 30px;font-size:15px}
+.hero p.lede{color:#d4d6da;font-size:19px;max-width:30em;margin:0 0 28px}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.panel{background:var(--dk2);border:1px solid #2f3237;border-radius:6px;padding:26px}
+.score{display:flex;align-items:baseline;gap:12px}.score b{font:700 72px/1 'Barlow Condensed',sans-serif}
+.stars{color:#f2b01e;letter-spacing:3px;font-size:18px}
+.panel p{margin:8px 0 0;color:#b8bbc1;font-size:15px}
+.panel hr{border:0;border-top:1px solid #34373c;margin:20px 0}
+.panel dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 16px;font-size:15px}.panel dt{color:#8e9197}.panel dd{margin:0}
+.seam{display:block;width:100%;height:auto;margin-top:6px}
+@media(max-width:860px){.hero{grid-template-columns:1fr;align-items:start}}
+
+.sec{padding:clamp(56px,8vw,104px) 0}
+.sec h2{font-size:clamp(38px,5vw,60px)}
+.lead{color:var(--mut);max-width:36em;margin:14px 0 36px}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid var(--ink)}
+.svc div{padding:26px 26px 26px 0;border-bottom:1px solid var(--line)}
+.svc div+div{padding-left:26px;border-left:1px solid var(--line)}
+.svc small{font:600 14px 'Barlow Condensed',sans-serif;color:var(--acc);letter-spacing:.1em}
+.svc h3{font-size:30px;margin:8px 0 10px}.svc p{margin:0;color:var(--mut)}
+@media(max-width:820px){.svc{grid-template-columns:1fr}.svc div,.svc div+div{padding:22px 0;border-left:0}}
+
+.rev{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.ql{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.ql figure{margin:0;padding-top:20px;border-top:4px solid var(--acc)}
+.ql blockquote{margin:0;font-size:21px;line-height:1.4;font-weight:500}
+.ql figcaption{margin-top:14px;color:var(--mut);font-size:15px}
+.note{color:var(--mut);font-size:14px;margin-top:32px}
+@media(max-width:820px){.ql{grid-template-columns:1fr}}
+
+.est .eg{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(24px,5vw,64px);align-items:start}
+.steps{list-style:none;padding:0;margin:26px 0 0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:8px;padding:14px 0;border-top:1px solid var(--line)}
+.steps li::before{content:"0" counter(s);font:700 22px 'Barlow Condensed',sans-serif;color:var(--acc)}
+@media(max-width:820px){.est .eg{grid-template-columns:1fr}}
+
+.vis{background:var(--dk);color:#fff}
+.vg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,48px)}
+.vg h3{font-size:22px;color:#a9acb2;letter-spacing:.08em;margin-bottom:12px}
+.vg a{text-decoration:none}.big{font:700 34px/1.1 'Barlow Condensed',sans-serif}
+.hrs{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px solid #2c2e33}
+@media(max-width:820px){.vg{grid-template-columns:1fr}}
+footer{background:#0f1012;color:#8e9197;padding:26px 0 34px;font-size:14px}
+</style></head><body>
+<div style="background:#111;color:#eee;font:13px/1.4 system-ui,sans-serif;text-align:center;padding:8px 14px"><b style="color:#fde68a">Demo</b> made for Smith Auto Body by Valtrim Fetahu, to show what your website could look like. Not your official site.</div>
+<header class="hd"><div class="w">
+ <nav class="nav"><a class="lg" href="#top">Smith <span>Auto Body</span></a>
+  <a class="btn" href="tel:+16789293164"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>(678) 929-3164</a></nav>
+ <div class="hero" id="top">
+  <div>
+   <p class="kick">Collision &amp; body repair · Luthersville, Georgia</p>
+   <h1>“I cannot tell where <em>the repair was made.”</em></h1>
+   <p class="by">Joe, in a Facebook review</p>
+   <p class="lede">Mike Smith's body shop on Roosevelt Highway, Luthersville. Snap a few photos of the damage and get an estimate without driving over first.</p>
+   <div class="acts"><a class="btn" href="#estimate">Send photos for an estimate</a><a class="btn ghost" href="tel:+16789293164">Call the shop</a></div>
+  </div>
+  <aside class="panel" aria-label="Ratings and hours">
+   <div class="score"><b>4.9</b><span class="stars" aria-label="5 stars">★★★★★</span></div>
+   <p>from 48 Google and Facebook reviews</p>
+   <svg class="seam" viewBox="0 0 300 40" aria-hidden="true"><path d="M0 30 C60 30 80 8 150 8 S240 30 300 30" fill="none" stroke="#3a3d42" stroke-width="2"/><path d="M0 30 C60 30 80 8 150 8" fill="none" stroke="#c8231f" stroke-width="2"/></svg>
+   <hr>
+   <dl><dt>Open</dt><dd>Mon – Fri, 8am – 6pm</dd><dt>Where</dt><dd>27590 Roosevelt Hwy, Luthersville</dd></dl>
+  </aside>
+ </div>
+</div></header>
+
+<section class="sec"><div class="w">
+ <h2>What we fix</h2>
+ <p class="lead">From a small dent to real accident damage, the goal is the same: you shouldn't be able to see it happened.</p>
+ <div class="svc">
+  <div><small>01</small><h3>Collision repair</h3><p>Accident damage taken back to straight panels, clean gaps and a car you're happy to drive again.</p></div>
+  <div><small>02</small><h3>Body &amp; paint</h3><p>Dents, scrapes and rust spots repaired and painted to blend with the rest of the car.</p></div>
+  <div><small>03</small><h3>Welding</h3><p>Customers trust Mike with more than cars. If it needs welding, ask.</p></div>
+ </div>
+</div></section>
+
+<section class="sec rev"><div class="w">
+ <h2>In customers' words</h2>
+ <p class="lead">A few lines from Smith Auto Body's reviews.</p>
+ <div class="ql">
+  <figure><blockquote>“There is no one I would trust more to fix my cars or weld anything for me than Mike Smith.”</blockquote><figcaption>David · Facebook review</figcaption></figure>
+  <figure><blockquote>“They provide excellent customer service and high quality work.”</blockquote><figcaption>Larry · Facebook review</figcaption></figure>
+  <figure><blockquote>“They do great work! Would definitely recommend them.”</blockquote><figcaption>Andrea · Facebook review</figcaption></figure>
+ </div>
+</div></section>
+
+<section class="sec est" id="estimate"><div class="w eg">
+ <div>
+  <h2>Send photos for a free estimate</h2>
+  <p class="lead" style="margin-bottom:0">Most body damage can be priced, or at least narrowed down, from a few phone photos.</p>
+  <ol class="steps"><li>Step back and photograph the whole side of the car.</li><li>Then get close-ups of every dent, scrape or crack.</li><li>Mike calls or texts you back with a price.</li></ol>
+  <p style="margin-top:22px">Rather talk? Call <a href="tel:+16789293164"><b>(678) 929-3164</b></a></p>
+ </div>
+ <div>
+<form class="qf" id="qf" novalidate>
+ <label class="drop" id="drop" for="file" style="margin-top:0">
+  <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h3l2-3h6l2 3h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg>
+  <b>Add photos of the damage</b><small>Tap to take or choose photos, up to 6</small>
+ </label>
+ <input id="file" type="file" accept="image/*" multiple hidden>
+ <div class="thumbs" id="thumbs"></div>
+ <label>What do you need?<select id="job"><option>Accident / collision damage</option><option>Dent or scrape</option><option>Paint work</option><option>Welding</option><option>Something else</option></select></label>
+ <div class="two">
+  <label>Your name<input id="nm" autocomplete="name" placeholder="e.g. Sarah"></label>
+  <label>Phone<input id="ph" type="tel" autocomplete="tel" placeholder="(678) ..."></label>
+ </div>
+ <label>ZIP code<input id="pc" autocomplete="postal-code" inputmode="numeric" placeholder="e.g. 30251"></label>
+ <label>Anything else? (optional)<textarea id="msg" placeholder="e.g. Hit a deer, front bumper and headlight on the passenger side"></textarea></label>
+ <div class="err" id="err" role="alert"></div>
+ <button class="send" type="submit">Send photos for a free estimate</button>
+</form>
+<div class="done qf" id="done">
+ <b style="font-size:20px">Sent. Here's what Mike would get:</b>
+ <p style="color:var(--mut);margin:6px 0 0;font-size:14px">This is a demo, so nothing was actually sent. On the live site it arrives on Mike's phone right away, photos included.</p>
+ <div class="phone"><div class="top"><div class="av">✓</div><div><b>New estimate request</b><br><small style="color:#8696a0">from your website</small></div></div><div class="bub" id="bub"></div></div>
+ <button class="again" id="again" type="button">Try it again</button>
+</div>
+ </div>
+</div></section>
+
+<section class="sec vis"><div class="w vg">
+ <div><h3>Call</h3><a class="big" href="tel:+16789293164">(678) 929-3164</a><p style="color:#a9acb2;margin:10px 0 0">michael.nhb@gmail.com</p></div>
+ <div><h3>Visit</h3><p class="big" style="margin:0">27590 Roosevelt Hwy</p><p style="color:#a9acb2;margin:10px 0 0">Luthersville, GA 30251 · Meriwether County</p></div>
+ <div><h3>Hours</h3><div class="hrs"><span>Mon – Fri</span><span>8am – 6pm</span></div><div class="hrs"><span>Sat – Sun</span><span>Closed</span></div></div>
+</div></section>
+<footer><div class="w">Smith Auto Body · Luthersville, GA · Demo website by Valtrim Fetahu</div></footer>
+<script>
+{
+ const files=[],MAX=6,$=id=>document.getElementById(id);
+ const input=$('file'),thumbs=$('thumbs'),drop=$('drop');
+ const render=()=>{thumbs.innerHTML='';files.forEach((f,i)=>{const d=document.createElement('div'),im=document.createElement('img'),b=document.createElement('button');im.src=f;im.alt='Photo '+(i+1);b.type='button';b.textContent='×';b.setAttribute('aria-label','Remove photo');b.onclick=()=>{URL.revokeObjectURL(f);files.splice(i,1);render()};d.append(im,b);thumbs.append(d)})};
+ const add=l=>{for(const f of l){if(files.length<MAX&&f.type.startsWith('image/'))files.push(URL.createObjectURL(f))}render()};
+ input.onchange=()=>{add(input.files);input.value=''};
+ drop.tabIndex=0;drop.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();input.click()}});
+ ['dragenter','dragover'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.add('over')}));
+ ['dragleave','drop'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.remove('over')}));
+ drop.addEventListener('drop',e=>add(e.dataTransfer.files));
+ $('qf').onsubmit=e=>{e.preventDefault();const nm=$('nm').value.trim(),ph=$('ph').value.trim(),pc=$('pc').value.trim();
+  if(!nm||!ph||!pc){$('err').textContent='Please add your name, phone and ZIP code so we can get back to you.';return}
+  $('err').textContent='';const bub=$('bub');bub.innerHTML='';
+  if(files.length){const p=document.createElement('div');p.className='pics';files.slice(0,3).forEach(f=>{const i=document.createElement('img');i.src=f;i.alt='';p.append(i)});bub.append(p)}
+  const note=$('msg').value.trim();
+  bub.append(document.createTextNode('Job: '+$('job').value+'\nName: '+nm+'\nPhone: '+ph+'\nZIP: '+pc+(note?'\nNote: '+note:'')+'\nPhotos: '+(files.length||'none')));
+  $('qf').style.display='none';$('done').style.display='block';$('done').scrollIntoView({behavior:'smooth',block:'center'})};
+ $('again').onclick=()=>{$('done').style.display='none';$('qf').style.display='block'};
+}
+</script>
+</body></html>
