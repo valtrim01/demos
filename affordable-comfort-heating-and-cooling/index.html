@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en-US"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Affordable Comfort Heating &amp; Cooling · Glencoe, KY</title><meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Cpath d=%22M16 2a14 14 0 0 0 0 28z%22 fill=%22%231d4f6e%22/%3E%3Cpath d=%22M16 2a14 14 0 0 1 0 28z%22 fill=%22%23c2410c%22/%3E%3C/svg%3E">
+<meta name="description" content="Heating and air conditioning repair, installation and maintenance in Glencoe, Kentucky. All makes and models, including geothermal. Free estimates.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* DIRECTION: "the thermostat". Calm, precise, product-like. One family (Hanken Grotesk), warm heat primary, one cool accent. 8px scale, radius 10/20/pill. */
+:root{color-scheme:light;--bg:#f4f5f2;--surface:#fff;--ink:#14181b;--mut:#5b6368;--line:#dfe2dd;--acc:#c2410c;--acc-h:#9a330a;--onacc:#fff;--cool:#1d4f6e;--soft:#fbf1ea;--err:#b42318;
+ --sh:0 1px 2px rgba(20,24,27,.06),0 12px 32px rgba(20,24,27,.06)}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.6 'Hanken Grotesk',system-ui,sans-serif;color:var(--ink);background:var(--bg);overflow-x:clip;font-variant-numeric:tabular-nums}
+h1,h2,h3{margin:0;line-height:1.04;letter-spacing:-.03em;font-weight:700;text-wrap:balance}
+a{color:inherit}.w{max-width:1140px;margin:0 auto;padding:0 max(5vw,16px)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.eye{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin:0 0 16px}
+a.tel{flex-shrink:0}
+
+/* photo estimate form (shared block) */
+.qf{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:clamp(18px,3vw,28px);box-shadow:var(--sh)}
+.drop{display:block;border:2px dashed var(--acc);border-radius:14px;padding:24px;text-align:center;cursor:pointer;background:var(--soft)}
+.drop.over{filter:brightness(.96)}
+.drop svg{width:40px;height:40px;stroke:var(--acc);fill:none;stroke-width:1.7}
+.drop b{display:block;margin-top:6px}.drop small{color:var(--mut)}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(70px,1fr));gap:8px;margin-top:10px}
+.thumbs div{position:relative;aspect-ratio:1;border-radius:10px;overflow:hidden;background:#ccc}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.thumbs button{position:absolute;top:4px;right:4px;width:24px;height:24px;border-radius:50%;border:0;background:rgba(0,0,0,.65);color:#fff;cursor:pointer}
+.qf label{display:block;font-size:14px;font-weight:600;margin-top:14px}
+.qf input,.qf select,.qf textarea{width:100%;margin-top:6px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font:16px inherit;font-family:inherit;background:var(--bg);color:var(--ink)}
+.qf textarea{min-height:84px;resize:vertical}
+.qf input:focus,.qf select:focus,.qf textarea:focus{outline:2px solid var(--acc);outline-offset:1px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.two label{margin-top:14px}
+.err{color:var(--err);font-size:14px;min-height:1.2em;margin-top:10px}
+.send{width:100%;margin-top:14px;min-height:52px;border:0;border-radius:999px;background:var(--acc);color:var(--onacc);font:700 16px inherit;font-family:inherit;cursor:pointer;transition:background .15s}
+.send:hover{background:var(--acc-h)}
+.done{display:none}
+.phone{margin:16px auto 0;max-width:320px;background:#0b141a;border-radius:22px;padding:14px;color:#e9edef;font-size:14px}
+.phone .top{display:flex;gap:10px;align-items:center;padding-bottom:10px;border-bottom:1px solid #22303a;margin-bottom:12px}
+.phone .av{width:30px;height:30px;border-radius:50%;background:var(--acc);color:var(--onacc);display:grid;place-items:center;font-weight:700}
+.bub{background:#005c4b;border-radius:10px 10px 2px 10px;padding:10px 12px;white-space:pre-wrap;line-height:1.45}
+.bub .pics{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-bottom:8px}
+.bub .pics img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px}
+.again{margin-top:14px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:600 15px inherit;font-family:inherit;cursor:pointer}
+@media(max-width:520px){.two{grid-template-columns:1fr}}
+
+/* page */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 26px;border-radius:999px;background:var(--acc);color:var(--onacc);font-weight:600;text-decoration:none;transition:background .15s}
+.btn:hover{background:var(--acc-h)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}.btn.ghost:hover{background:rgba(20,24,27,.05)}
+.mast{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:72px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;letter-spacing:-.01em;font-size:17px;line-height:1.15}
+.brand i{flex-shrink:0;width:28px;height:28px;border-radius:50%;background:conic-gradient(from 180deg,var(--cool) 0 50%,var(--acc) 50% 100%);box-shadow:inset 0 0 0 7px var(--bg)}
+.mast a.tel{font-weight:600;text-decoration:none;white-space:nowrap;padding:10px 16px;border-radius:999px;background:var(--surface);border:1px solid var(--line)}
+@media(max-width:560px){.brand span small{display:none}.mast a.tel{padding:8px 12px;font-size:15px}}
+.brand small{display:block;font-weight:500;color:var(--mut);font-size:13px;letter-spacing:0}
+
+.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(32px,6vw,88px);align-items:center;padding-top:clamp(40px,7vw,104px);padding-bottom:clamp(56px,8vw,120px)}
+.hero h1{font-size:clamp(44px,6.6vw,84px);letter-spacing:-.045em}
+.hero h1 span{color:var(--mut)}
+.hero .sub{font-size:clamp(18px,1.6vw,20px);color:var(--mut);max-width:31em;margin:24px 0 32px}
+.hero .sub b{color:var(--ink);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.dial{position:relative;aspect-ratio:1;max-width:360px;width:100%;justify-self:end;border-radius:50%;background:var(--surface);box-shadow:var(--sh);display:grid;place-items:center}
+.dial svg{position:absolute;inset:0;width:100%;height:100%}
+.dial .rd{text-align:center}
+.dial .rd b{display:block;font-size:clamp(40px,5vw,60px);letter-spacing:-.04em;line-height:1}
+.dial .rd small{display:block;color:var(--mut);font-size:14px;margin-top:8px;font-weight:500}
+@media(max-width:820px){.hero{grid-template-columns:1fr}.dial{justify-self:start;max-width:200px}}
+
+.facts{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts .w{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.facts div.f{padding:28px 20px 28px 0}
+.facts div.f+div.f{padding-left:20px;border-left:1px solid var(--line)}
+.facts b{display:block;font-size:22px;letter-spacing:-.02em}
+.facts span{color:var(--mut);font-size:15px}
+@media(max-width:820px){.facts .w{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div.f:nth-child(3){padding-left:0;border-left:0}.facts div.f:nth-child(n+3){border-top:1px solid var(--line)}}
+
+.sec{padding:clamp(64px,9vw,128px) 0}
+.sec h2{font-size:clamp(34px,4.6vw,56px);letter-spacing:-.035em}
+.lead{color:var(--mut);max-width:32em;margin:16px 0 0;font-size:18px}
+.split{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,6vw,88px);align-items:start}
+@media(max-width:860px){.split{grid-template-columns:1fr}}
+.svc{list-style:none;margin:0;padding:0;counter-reset:s}
+.svc li{counter-increment:s;display:grid;grid-template-columns:48px minmax(0,1fr);gap:8px 16px;padding:22px 0;border-top:1px solid var(--line)}
+.svc li:last-child{border-bottom:1px solid var(--line)}
+.svc li::before{content:counter(s,decimal-leading-zero);color:var(--acc);font-weight:600;font-size:15px;padding-top:4px}
+.svc b{font-size:21px;letter-spacing:-.015em;display:block}
+.svc span{color:var(--mut)}
+
+.band{background:var(--cool);color:#eaf1f5}
+.band .w{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(28px,6vw,80px);align-items:end}
+.band h2{font-size:clamp(32px,4.2vw,52px)}
+.band p{color:#c3d5e0;font-size:18px;margin:18px 0 0;max-width:32em}
+.band .eye{color:#9fbccd}
+.band .btn{background:#fff;color:var(--ink)}.band .btn:hover{background:#e8eef2}
+@media(max-width:860px){.band .w{grid-template-columns:1fr}}
+
+.tips{margin:28px 0 0;padding:0;list-style:none}
+.tips li{display:flex;gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+.tips li b{flex:0 0 28px;height:28px;border-radius:50%;background:var(--surface);border:1px solid var(--line);display:grid;place-items:center;font-size:14px}
+
+.find{list-style:none;margin:0;padding:0}
+.find li{display:grid;grid-template-columns:minmax(0,.6fr) minmax(0,1.4fr);gap:16px;padding:18px 0;border-top:1px solid var(--line)}
+.find li:last-child{border-bottom:1px solid var(--line)}
+.find li span:first-child{color:var(--mut)}
+@media(max-width:520px){.find li{grid-template-columns:1fr;gap:2px}}
+footer{border-top:1px solid var(--line);padding:32px 0 44px;color:var(--mut);font-size:15px}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+</style></head><body>
+<div class="demo-banner" style="background:#000;color:#eee;font:13px/1.45 system-ui,sans-serif;text-align:center;padding:8px 16px"><b style="color:#fff">Demo</b> made for Affordable Comfort Heating &amp; Cooling by Valtrim Fetahu, to show what your website could look like. Not your official site.</div>
+<header class="w mast">
+ <a class="brand" href="#top"><i aria-hidden="true"></i><span>Affordable Comfort<small>Heating &amp; Cooling · Glencoe, KY</small></span></a>
+ <a class="tel" href="tel:+18594960314">(859) 496-0314</a>
+</header>
+<main id="top">
+<section class="w hero">
+ <div>
+  <p class="eye">Heating &amp; cooling in Glencoe, Kentucky</p>
+  <h1>Any make. Any model. <span>Even geothermal.</span></h1>
+  <p class="sub">Repairs, replacements and new systems from <b>Earl Sizemore's</b> shop on US 127. More than 15 years in heating and cooling, and the estimate is free.</p>
+  <div class="cta">
+   <a class="btn" href="tel:+18594960314">Call (859) 496-0314</a>
+   <a class="btn ghost" href="#estimate">Send photos for an estimate</a>
+  </div>
+ </div>
+ <div class="dial" aria-hidden="true">
+  <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="84" fill="none" stroke="#dfe2dd" stroke-width="6"/>
+   <path d="M100 16 A84 84 0 0 0 100 184" fill="none" stroke="#1d4f6e" stroke-width="6" stroke-linecap="round"/>
+   <path d="M100 16 A84 84 0 0 1 100 184" fill="none" stroke="#c2410c" stroke-width="6" stroke-linecap="round"/>
+   <circle cx="100" cy="16" r="7" fill="#fff" stroke="#14181b" stroke-width="3"/></svg>
+  <div class="rd"><b>15+</b><small>years in heating<br>and cooling</small></div>
+ </div>
+</section>
+
+<div class="facts"><div class="w">
+ <div class="f"><b>All makes</b><span>and models repaired</span></div>
+ <div class="f"><b>Geothermal</b><span>systems serviced too</span></div>
+ <div class="f"><b>Bryant</b><span>dealer for new systems</span></div>
+ <div class="f"><b>Free</b><span>estimates</span></div>
+</div></div>
+
+<section class="sec"><div class="w split">
+ <div>
+  <p class="eye">What we do</p>
+  <h2>Heat in winter. Cool air in July.</h2>
+  <p class="lead">Competitive pricing on repairs and on replacements, for homes in Glencoe and the communities around it.</p>
+ </div>
+ <ol class="svc">
+  <li><div><b>Furnace repair &amp; service</b><span>Get the heat back on, whatever brand is in the basement.</span></div></li>
+  <li><div><b>AC repair &amp; service</b><span>Diagnosis and repair on central air that quit or runs warm.</span></div></li>
+  <li><div><b>Heat pumps</b><span>Repair, maintenance and new installs.</span></div></li>
+  <li><div><b>Geothermal</b><span>Repairs and service on ground-source heat pump systems.</span></div></li>
+  <li><div><b>New systems</b><span>Complete furnace, AC and heat pump installs as a Bryant dealer.</span></div></li>
+  <li><div><b>Yearly maintenance</b><span>A tune-up before the season keeps small problems small.</span></div></li>
+ </ol>
+</div></section>
+
+<section class="sec band"><div class="w">
+ <div>
+  <p class="eye">Owner-run</p>
+  <h2>When you call, you're calling Earl's shop.</h2>
+  <p>Affordable Comfort is a local business on Highway 127 North in Glencoe, run by Earl Sizemore.</p>
+ </div>
+ <div><a class="btn" href="tel:+18594960314">Call (859) 496-0314</a></div>
+</div></section>
+
+<section class="sec" id="estimate"><div class="w split">
+ <div>
+  <p class="eye">Free estimate</p>
+  <h2>Send photos for a free estimate</h2>
+  <p class="lead">A photo of the unit's label shows the make, model and age before anyone drives out, so the first visit can be the fix.</p>
+  <ol class="tips">
+   <li><b>1</b><span>The data label on the outside unit or furnace.</span></li>
+   <li><b>2</b><span>The whole unit, plus the thermostat.</span></li>
+   <li><b>3</b><span>What it's doing, or not doing.</span></li>
+  </ol>
+ </div>
+ <div><form class="qf" id="qf" novalidate>
+ <label class="drop" id="drop" for="file" style="margin-top:0">
+  <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h3l2-3h6l2 3h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg>
+  <b>Add photos of your unit</b><small>Tap to take or choose photos, up to 6</small>
+ </label>
+ <input id="file" type="file" accept="image/*" multiple hidden>
+ <div class="thumbs" id="thumbs"></div>
+ <label>What do you need?<select id="job"><option>No heat</option><option>No cooling</option><option>Heat pump</option><option>Geothermal</option><option>New system</option><option>Maintenance</option><option>Something else</option></select></label>
+ <div class="two">
+  <label>Your name<input id="nm" autocomplete="name" placeholder="e.g. Sarah"></label>
+  <label>Phone<input id="ph" type="tel" autocomplete="tel" placeholder="(859) ..."></label>
+ </div>
+ <label>ZIP code<input id="pc" autocomplete="postal-code" inputmode="numeric" placeholder="e.g. 41046"></label>
+ <label>Anything else? (optional)<textarea id="msg" placeholder="e.g. Furnace clicks on but no warm air"></textarea></label>
+ <div class="err" id="err" role="alert"></div>
+ <button class="send" type="submit">Send photos for a free estimate</button>
+</form>
+<div class="done qf" id="done">
+ <b style="font-size:20px">Sent. Here's what Earl would get:</b>
+ <p style="color:var(--mut);margin:6px 0 0;font-size:14px">This is a demo, so nothing was actually sent. On the live site it arrives on Earl's phone right away, photos included.</p>
+ <div class="phone"><div class="top"><div class="av">✓</div><div><b>New estimate request</b><br><small style="color:#8696a0">from your website</small></div></div><div class="bub" id="bub"></div></div>
+ <button class="again" id="again" type="button">Try it again</button>
+</div>
+</div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w split">
+ <div><p class="eye">Find us</p><h2>Glencoe and the towns around it</h2></div>
+ <ul class="find">
+  <li><span>Shop</span><span>11620 US Hwy 127 N, Glencoe, KY 41046</span></li>
+  <li><span>Phone</span><span><a href="tel:+18594960314">(859) 496-0314</a></span></li>
+  <li><span>Ask for</span><span>Earl Sizemore</span></li>
+  <li><span>Area</span><span>Glencoe and neighboring communities</span></li>
+ </ul>
+</div></section>
+</main>
+<footer><div class="w"><span>Affordable Comfort Heating &amp; Cooling · Glencoe, KY</span><span>Demo website by Valtrim Fetahu</span></div></footer>
+<script>
+{
+ const files=[],MAX=6,$=id=>document.getElementById(id);
+ const input=$('file'),thumbs=$('thumbs'),drop=$('drop');
+ const render=()=>{thumbs.innerHTML='';files.forEach((f,i)=>{const d=document.createElement('div'),im=document.createElement('img'),b=document.createElement('button');im.src=f;im.alt='Photo '+(i+1);b.type='button';b.textContent='×';b.setAttribute('aria-label','Remove photo');b.onclick=()=>{URL.revokeObjectURL(f);files.splice(i,1);render()};d.append(im,b);thumbs.append(d)})};
+ const add=l=>{for(const f of l){if(files.length<MAX&&f.type.startsWith('image/'))files.push(URL.createObjectURL(f))}render()};
+ input.onchange=()=>{add(input.files);input.value=''};
+ ['dragenter','dragover'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.add('over')}));
+ ['dragleave','drop'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.remove('over')}));
+ drop.addEventListener('drop',e=>add(e.dataTransfer.files));
+ $('qf').onsubmit=e=>{e.preventDefault();const nm=$('nm').value.trim(),ph=$('ph').value.trim(),pc=$('pc').value.trim();
+  if(!nm||!ph||!pc){$('err').textContent='Please add your name, phone and ZIP code so we can get back to you.';return}
+  $('err').textContent='';const bub=$('bub');bub.innerHTML='';
+  if(files.length){const p=document.createElement('div');p.className='pics';files.slice(0,3).forEach(f=>{const i=document.createElement('img');i.src=f;i.alt='';p.append(i)});bub.append(p)}
+  const note=$('msg').value.trim();
+  bub.append(document.createTextNode('Job: '+$('job').value+'\nName: '+nm+'\nPhone: '+ph+'\nZIP: '+pc+(note?'\nNote: '+note:'')+'\nPhotos: '+(files.length||'none')));
+  $('qf').style.display='none';$('done').style.display='block';$('done').scrollIntoView({behavior:'smooth',block:'center'})};
+ $('again').onclick=()=>{$('done').style.display='none';$('qf').style.display='block'};
+}
+</script>
+</body></html>
