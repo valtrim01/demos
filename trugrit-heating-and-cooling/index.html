@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en-US"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TruGrit Heating & Cooling, Sandusky OH</title><meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+/* DIRECTION clean product-page calm (big type, lots of white, grey bands). IDEA 'within an hour of Sandusky': a service-radius map. COLOR white + #f5f5f7 bands, near-black ink, one Lake Erie blue for actions. TYPE Manrope throughout, 800 for display. LAYOUT centered hero + radius map, bento services grid, trust band, form, hours/area. */
+:root{color-scheme:light;--bg:#fff;--alt:#f5f5f7;--card:#fff;--ink:#1d1d1f;--mut:#62626a;--line:#e3e3e8;--soft:#eef5fa;--acc:#0b6894;--onacc:#fff;--r:22px}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color:var(--ink);background:var(--bg);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}img,svg{max-width:100%}
+.w{max-width:1160px;margin:0 auto;padding:0 max(5vw,16px)}
+a:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:6px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+.qf{background:var(--card);border:1px solid var(--line);border-radius:var(--r,18px);padding:clamp(18px,3vw,28px)}
+.drop{display:block;border:2px dashed var(--acc);border-radius:14px;padding:24px;text-align:center;cursor:pointer;background:var(--soft)}
+.drop.over{filter:brightness(.96)}
+.drop svg{width:40px;height:40px;stroke:var(--acc);fill:none;stroke-width:1.7}
+.drop b{display:block;margin-top:6px}.drop small{color:var(--mut)}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(70px,1fr));gap:8px;margin-top:10px}
+.thumbs div{position:relative;aspect-ratio:1;border-radius:10px;overflow:hidden;background:#ccc}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.thumbs button{position:absolute;top:4px;right:4px;width:24px;height:24px;border-radius:50%;border:0;background:rgba(0,0,0,.65);color:#fff;cursor:pointer}
+.qf label{display:block;font-size:14px;font-weight:600;margin-top:14px}
+.qf input,.qf select,.qf textarea{width:100%;margin-top:6px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font:16px inherit;font-family:inherit;background:var(--bg);color:var(--ink)}
+.qf textarea{min-height:84px;resize:vertical}
+.qf input:focus,.qf select:focus,.qf textarea:focus{outline:2px solid var(--acc);outline-offset:1px}
+.drop:focus-within{outline:2px solid var(--acc);outline-offset:2px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.two label{margin-top:14px}
+.err{color:#c0262d;font-size:14px;min-height:1.2em;margin-top:10px}
+.send{width:100%;margin-top:14px;min-height:50px;border:0;border-radius:12px;background:var(--acc);color:var(--onacc);font:700 16px inherit;font-family:inherit;cursor:pointer}
+.send:focus-visible,.again:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.done{display:none}
+.phone{margin:16px auto 0;max-width:320px;background:#0b141a;border-radius:22px;padding:14px;color:#e9edef;font-size:14px}
+.phone .top{display:flex;gap:10px;align-items:center;padding-bottom:10px;border-bottom:1px solid #22303a;margin-bottom:12px}
+.phone .av{width:30px;height:30px;border-radius:50%;background:var(--acc);color:var(--onacc);display:grid;place-items:center;font-weight:700}
+.bub{background:#005c4b;border-radius:10px 10px 2px 10px;padding:10px 12px;white-space:pre-wrap;line-height:1.45}
+.bub .pics{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-bottom:8px}
+.bub .pics img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px}
+.again{margin-top:14px;min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 15px inherit;font-family:inherit;cursor:pointer}
+@media(max-width:520px){.two{grid-template-columns:1fr}}
+
+
+body{font:17px/1.6 Manrope,system-ui,sans-serif}
+h1,h2,h3{font-weight:800;line-height:1.04;letter-spacing:-.035em;margin:0;text-wrap:balance}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:64px}
+.lg{font-weight:800;font-size:18px;text-decoration:none;letter-spacing:-.02em}
+.lg span{color:var(--acc)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--acc);color:var(--onacc);font-weight:600;text-decoration:none;white-space:nowrap}
+.lnk{color:var(--acc);font-weight:600;text-decoration:none}.lnk:hover{text-decoration:underline}
+.hero{text-align:center;padding-top:clamp(48px,8vw,110px)}
+.hero .k{color:var(--acc);font-weight:600;margin:0 0 14px}
+.hero h1{font-size:clamp(42px,7.4vw,92px);max-width:13ch;margin:0 auto}
+.hero p.l{font-size:clamp(18px,1.8vw,21px);color:var(--mut);max-width:34em;margin:22px auto 30px}
+.acts{display:flex;flex-wrap:wrap;gap:22px;justify-content:center;align-items:center}
+.map{display:block;width:min(100%,760px);margin:clamp(36px,6vw,64px) auto 0}
+.sec{padding:clamp(64px,9vw,120px) 0}.alt{background:var(--alt)}
+.sec h2{font-size:clamp(32px,4.6vw,56px);margin-bottom:14px}
+.lead{color:var(--mut);max-width:36em;margin:0 0 40px;font-size:19px}
+.bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+.bento div{background:var(--card);border-radius:var(--r);padding:clamp(22px,3vw,34px)}
+.bento .big{grid-column:span 3;min-height:250px;display:flex;flex-direction:column;justify-content:flex-end}
+.bento .sm{grid-column:span 2}
+.bento b{display:block;font-size:22px;font-weight:800;letter-spacing:-.02em;margin-bottom:6px}.bento span{color:var(--mut);font-size:16px}
+.bento .big b{font-size:clamp(26px,3vw,34px)}
+.bento .geo{background:#0b6894;color:#fff}.bento .geo span{color:#d3e7f2}
+.trust{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,4vw,48px)}
+.trust b{display:block;font-size:clamp(30px,3.6vw,44px);font-weight:800;letter-spacing:-.03em}
+.trust span{color:var(--mut)}
+.eg{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(24px,5vw,64px);align-items:start}
+.eg ol{padding-left:20px;margin:22px 0 0}.eg li{margin-bottom:10px}
+.info{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.info div{border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.info b{display:block;margin-bottom:8px;font-size:18px;font-weight:800}
+.hrs{display:flex;justify-content:space-between;gap:10px;font-size:16px;padding:3px 0}.hrs span:last-child{white-space:nowrap}
+footer{background:var(--alt);padding:30px 0 40px;font-size:14px;color:var(--mut)}
+@media(max-width:860px){.eg{grid-template-columns:1fr}.info,.trust{grid-template-columns:1fr}.bento .big,.bento .sm{grid-column:span 6}.bento .big{min-height:0}}
+@media(min-width:540px) and (max-width:860px){.bento .sm{grid-column:span 3}}
+</style></head><body>
+<div style="background:#111;color:#eee;font:13px/1.4 system-ui,sans-serif;text-align:center;padding:8px 14px"><b style="color:#fde68a">Demo</b> made for TruGrit Heating &amp; Cooling by Valtrim Fetahu, to show what your website could look like. Not your official site.</div>
+<header class="w"><div class="nav"><a class="lg" href="#top">Tru<span>Grit</span> Heating &amp; Cooling</a><a class="btn" href="tel:+14193666186">(419) 366-6186</a></div></header>
+<main id="top">
+<section class="w hero">
+ <p class="k">Sandusky, Ohio · BBB A+ accredited</p>
+ <h1>Heat, cool and geothermal. Within an hour of Sandusky.</h1>
+ <p class="l">Tom Vaccaro started TruGrit in 2022. Boilers, furnaces, air conditioning and geothermal systems, for homes and businesses around Sandusky.</p>
+ <div class="acts"><a class="btn" href="#estimate">Send photos for a free estimate</a><a class="lnk" href="tel:+14193666186">Or call (419) 366-6186 &rsaquo;</a></div>
+ <svg class="map" viewBox="0 0 760 330" role="img" aria-label="Map showing a one-hour service area around Sandusky on Lake Erie">
+  <rect width="760" height="330" rx="26" fill="#f5f5f7"/>
+  <path d="M0 0h760v120c-70 10-120 40-190 34s-110-40-190-34-120 52-200 40S60 110 0 126z" fill="#d7e8f2"/>
+  <text x="560" y="62" font-family="Manrope,sans-serif" font-size="15" font-weight="600" fill="#5b8aa6" letter-spacing="3">LAKE ERIE</text>
+  <circle cx="380" cy="168" r="150" fill="#0b6894" fill-opacity=".07" stroke="#0b6894" stroke-opacity=".35" stroke-dasharray="6 7" stroke-width="2"/>
+  <circle cx="380" cy="168" r="90" fill="#0b6894" fill-opacity=".08"/>
+  <circle cx="380" cy="168" r="9" fill="#0b6894"/><circle cx="380" cy="168" r="18" fill="none" stroke="#0b6894" stroke-opacity=".4" stroke-width="2"/>
+  <text x="380" y="210" text-anchor="middle" font-family="Manrope,sans-serif" font-size="17" font-weight="800" fill="#1d1d1f">Sandusky</text>
+  <text x="380" y="302" text-anchor="middle" font-family="Manrope,sans-serif" font-size="14" font-weight="600" fill="#62626a">About one hour's drive</text>
+ </svg>
+</section>
+
+<section class="sec alt" style="margin-top:clamp(48px,7vw,90px)"><div class="w">
+ <h2>Every kind of heat.</h2>
+ <p class="lead">Repairs, cleanings and new systems, for houses and commercial buildings.</p>
+ <div class="bento">
+  <div class="big geo"><b>Geothermal systems</b><span>Heating and cooling that draws on the steady temperature of the ground.</span></div>
+  <div class="big"><b>Boilers</b><span>Boiler repair and service for hot-water heating systems.</span></div>
+  <div class="sm"><b>Air conditioning</b><span>Repair and replacement.</span></div>
+  <div class="sm"><b>Heating repair</b><span>Furnaces and heating systems, cleaned and fixed.</span></div>
+  <div class="sm"><b>Commercial</b><span>Heating, cooling and ventilation for businesses.</span></div>
+ </div>
+</div></section>
+
+<section class="sec"><div class="w trust">
+ <div><b>A+</b><span>BBB rating, accredited since January 2025</span></div>
+ <div><b>2022</b><span>The year Tom started TruGrit</span></div>
+ <div><b>1 hour</b><span>Service range from Sandusky</span></div>
+</div></section>
+
+<section class="sec alt" id="estimate"><div class="w eg">
+ <div>
+  <h2>Show us the problem.</h2>
+  <p class="lead" style="margin-bottom:0">A few photos of the unit, the boiler or the error code let Tom figure out what's needed before the visit.</p>
+  <ol><li>Photograph the equipment and its rating label.</li><li>Add anything that looks wrong: leaks, rust, a blinking light.</li><li>Tom calls you back with what it'll take.</li></ol>
+ </div>
+ <div><form class="qf" id="qf" novalidate>
+ <label class="drop" id="drop" for="file" style="margin-top:0">
+  <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h3l2-3h6l2 3h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg>
+  <b>Add photos of your system</b><small>Tap to take or choose photos, up to 6</small>
+ </label>
+ <input id="file" type="file" accept="image/*" multiple hidden>
+ <div class="thumbs" id="thumbs"></div>
+ <label>What do you need?<select id="job"><option>Heating repair</option><option>Boiler</option><option>Air conditioning</option><option>Geothermal</option><option>Commercial job</option><option>Something else</option></select></label>
+ <div class="two">
+  <label>Your name<input id="nm" autocomplete="name" placeholder="e.g. Sarah"></label>
+  <label>Phone<input id="ph" type="tel" autocomplete="tel" placeholder="(419) ..."></label>
+ </div>
+ <label>ZIP code<input id="pc" autocomplete="postal-code" inputmode="numeric" placeholder="e.g. 44870"></label>
+ <label>Anything else? (optional)<textarea id="msg" placeholder="e.g. Boiler is making a banging noise when it starts"></textarea></label>
+ <div class="err" id="err" role="alert"></div>
+ <button class="send" type="submit">Send photos for a free estimate</button>
+</form>
+<div class="done qf" id="done">
+ <b style="font-size:20px">Sent. Here's what Tom would get:</b>
+ <p style="color:var(--mut);margin:6px 0 0;font-size:14px">This is a demo, so nothing was actually sent. On the live site it arrives on Tom's phone right away, photos included.</p>
+ <div class="phone"><div class="top"><div class="av">&#10003;</div><div><b>New estimate request</b><br><small style="color:#8696a0">from your website</small></div></div><div class="bub" id="bub"></div></div>
+ <button class="again" id="again" type="button">Try it again</button>
+</div></div>
+</div></section>
+
+<section class="sec"><div class="w info">
+ <div><b>Hours</b><div class="hrs"><span>Mon – Fri</span><span>7:30am – 5pm</span></div><div class="hrs"><span>Sat – Sun</span><span>Closed</span></div></div>
+ <div><b>Where</b>Sandusky, OH<br>Jobs within about an hour of Sandusky.</div>
+ <div><b>Call</b><a href="tel:+14193666186">(419) 366-6186</a><br><span style="color:var(--mut)">trugrithvac@gmail.com</span></div>
+</div></section>
+</main>
+<footer><div class="w">TruGrit Heating &amp; Cooling · Sandusky, OH · Demo website by Valtrim Fetahu</div></footer>
+<script>
+{
+ const files=[],MAX=6,$=id=>document.getElementById(id);
+ const input=$('file'),thumbs=$('thumbs'),drop=$('drop');
+ const render=()=>{thumbs.innerHTML='';files.forEach((f,i)=>{const d=document.createElement('div'),im=document.createElement('img'),b=document.createElement('button');im.src=f;im.alt='Photo '+(i+1);b.type='button';b.textContent='×';b.setAttribute('aria-label','Remove photo');b.onclick=()=>{URL.revokeObjectURL(f);files.splice(i,1);render()};d.append(im,b);thumbs.append(d)})};
+ const add=l=>{for(const f of l){if(files.length<MAX&&f.type.startsWith('image/'))files.push(URL.createObjectURL(f))}render()};
+ input.onchange=()=>{add(input.files);input.value=''};
+ drop.tabIndex=0;drop.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();input.click()}});
+ ['dragenter','dragover'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.add('over')}));
+ ['dragleave','drop'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.remove('over')}));
+ drop.addEventListener('drop',e=>add(e.dataTransfer.files));
+ $('qf').onsubmit=e=>{e.preventDefault();const nm=$('nm').value.trim(),ph=$('ph').value.trim(),pc=$('pc').value.trim();
+  if(!nm||!ph||!pc){$('err').textContent='Please add your name, phone and ZIP code so we can get back to you.';return}
+  $('err').textContent='';const bub=$('bub');bub.innerHTML='';
+  if(files.length){const p=document.createElement('div');p.className='pics';files.slice(0,3).forEach(f=>{const i=document.createElement('img');i.src=f;i.alt='';p.append(i)});bub.append(p)}
+  const note=$('msg').value.trim();
+  bub.append(document.createTextNode('Job: '+$('job').value+'\nName: '+nm+'\nPhone: '+ph+'\nZIP: '+pc+(note?'\nNote: '+note:'')+'\nPhotos: '+(files.length||'none')));
+  $('qf').style.display='none';$('done').style.display='block';$('done').scrollIntoView({behavior:'smooth',block:'center'})};
+ $('again').onclick=()=>{$('done').style.display='none';$('qf').style.display='block'};
+}
+</script>
+</body></html>
